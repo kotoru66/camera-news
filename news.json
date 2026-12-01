@@ -1,27 +1,99 @@
 {
- "updated": "2026-11-30T22:33:57+00:00",
- "failed": [],
+ "updated": "2026-12-01T11:49:36+00:00",
+ "failed": [
+  "digicame"
+ ],
  "items": [
   {
-   "key": "dcwatch",
-   "title": "岡嶋和幸の「あとで買う」 2,041点目：雨や雪から大切なカメラを守るレインカバー - デジカメ Watch",
-   "link": "https://dc.watch.impress.co.jp/docs/column/okajima/2160595.html",
-   "desc": "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお",
-   "date": "2026-11-30T22:00:00+00:00"
+   "key": "petapixel",
+   "title": "Apple Reportedly Repairing Cracked iPhone Duo Screens Rather Than Replacing the Set",
+   "link": "https://petapixel.com/2026/12/01/apple-reportedly-repairing-cracked-iphone-duo-screens-rather-than-replacing-the-set/",
+   "desc": "Apple is reportedly changing its approach to dealing with iPhone Duo devices that have suffered a cracked inner screen. [Read More",
+   "date": "2026-12-01T11:48:01+00:00"
   },
   {
    "key": "dcwatch",
-   "title": "「OM SYSTEM PEN」をしっかり握れる黒檀グリップ 天然木とアルミ合金の一体型ベースプレート",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2160562.html",
-   "desc": "E&Iクリエイション株式会社（2ndfocus）は、ミラーレスカメラ「OM SYSTEM PEN」専用のグリップ一体型ベースプレートを11月28日（土）に発売した。カラーはブラックとシルバー。",
-   "date": "2026-11-30T22:00:00+00:00"
+   "title": "グランプリは初の2年連続受賞――「第17回高校生デジタルフォトコンテスト」受賞14作品が決定 「OM SYSTEM PLAZA」で作品展が開催",
+   "link": "https://dc.watch.impress.co.jp/docs/news/contest/2160947.html",
+   "desc": "日本工学院専門学校とOMデジタルソリューションズ株式会社は12月1日（火）、全国の高校生を対象とした「第17回高校生デジタルフォトコンテスト」の受賞14作品を発表した。12月17日（木）から28日（月）まで、「OM SYSTEM PLAZA」（東京都新宿区）で",
+   "date": "2026-12-01T08:54:05+00:00"
   },
   {
    "key": "dcwatch",
-   "title": "「TAMRONフォトコンテスト2026」入賞作品が決定 応募総数は6,368点 使用レンズも公開",
-   "link": "https://dc.watch.impress.co.jp/docs/news/contest/2160471.html",
-   "desc": "株式会社タムロンは、第5回「TAMRON フォトコンテスト2026」の審査結果を11月27日（金）に発表した。",
-   "date": "2026-11-30T22:00:00+00:00"
+   "title": "本日のお買い得商品 サンディスクの2TB外付けSSDが3割引で5万円台",
+   "link": "https://dc.watch.impress.co.jp/docs/news/saleitem/2160948.html",
+   "desc": "12月7日（月）までAmazonで実施中のブラックフライデーセールで、サンディスクの外付け2TB SSD「SDSSDE61-2T00-GH25」が通常価格31%OFFの5万280円で販売中だ。",
+   "date": "2026-12-01T08:47:54+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "撮影遠征に持ち出せるモカエキスプレスのセット THE NORTH FACEとBialettiのコラボ",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2160923.html",
+   "desc": "Bialetti Japan株式会社は、アウトドアブランド「THE NORTH FACE」とのコラボレーション第2弾として、「ザ・ノース・フェイス × ビアレッティ アドベンチャー コーヒーセット」などを12月4日（金）に発売する。いずれも数量限定。",
+   "date": "2026-12-01T08:30:00+00:00"
+  },
+  {
+   "key": "capa",
+   "title": "全国36路線の鉄道撮影ポイントを紹介したガイドブック 長根広和『ニッポン鉄道絶景攻略ガイド』",
+   "link": "https://getnavi.jp/capa/news/511712/",
+   "desc": "鉄道写真家・長根広和さんによる書籍『ニッポン鉄道絶景攻略ガイド』が発売されました。 路線別の撮影ポイントを紹介した鉄道撮影のロケーションガイドブックです。全国の36路線から、1路線につき4〜5か所の撮影ポイ...",
+   "date": "2026-12-01T08:15:08+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "キャンペーン：スウェーデン発「NYA-EVO」のアウトドア向けカメラバッグが15%引き",
+   "link": "https://dc.watch.impress.co.jp/docs/news/campaign/2160897.html",
+   "desc": "株式会社レイクプラッツは、H&Y Filters JAPANの直販サイトで「NYA-EVO製品 ブラックフライデーセール」を12月7日（月）まで開催している。スウェーデンのカメラバッグブランド「NYA-EVO」の製品を、最大15%引きで販売する。",
+   "date": "2026-12-01T08:00:00+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "キャンペーン：ニコンが「家族アルバム みてね」と初コラボ Z50II・Z5IIC購入者に“年割プラン”1年間無料",
+   "link": "https://dc.watch.impress.co.jp/docs/news/campaign/2160880.html",
+   "desc": "株式会社ニコンイメージングジャパンは12月1日（火）、株式会社MIXIが運営する写真・動画共有アプリ「家族アルバム みてね」と初めてタイアップし、「ニコンダイレクト限定 みてねプレミアム年割プラン無料キャンペーン」を開始した。対象期間は2027年3月31日（水",
+   "date": "2026-12-01T07:15:00+00:00"
+  },
+  {
+   "key": "shasha",
+   "title": "いつもの日常を引き寄せるキヤノン RF70-200mm F2.8 L IS USMの世界",
+   "link": "https://www.kitamura.jp/shasha/canon/rf70-200mm-f2-8-l-is-usm-7-20261201/",
+   "desc": "はじめに 今回ご紹介するのはキヤノンの大口径望遠レンズ「RF70-200mm F2.8 L IS USM」です。望遠レンズというと野鳥や風景、大きなボケを生かした人物撮影で活躍するイメージが強いかもしれません。レンズ本体 […]",
+   "date": "2026-12-01T07:00:19+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "仙台うみの杜水族館で「ペンギンパレード」が本日スタート オウサマペンギンのヒナは今しか見られない貴重なふわふわ姿",
+   "link": "https://dc.watch.impress.co.jp/docs/news/event/2160732.html",
+   "desc": "仙台うみの杜水族館は、冬の風物詩「ペンギンパレード」を開始した。期間は12月1日（火）～2027年2月28日（日）。",
+   "date": "2026-12-01T06:44:58+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "三重県菰野町が「令和10年度観光ポスター」用の写真を公募 1次選考後に一般投票で決定",
+   "link": "https://dc.watch.impress.co.jp/docs/news/contest/2160840.html",
+   "desc": "三重県菰野町は、令和10年度に使用する観光ポスターの写真を12月28日（月）16時30分まで公募している。応募は専用Webフォームで受け付けている。",
+   "date": "2026-12-01T06:00:00+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "キャンペーン：カラー管理ツール「Datacolor Spyder」製品が20%OFFに",
+   "link": "https://dc.watch.impress.co.jp/docs/news/campaign/2160845.html",
+   "desc": "イメージビジョン株式会社は、DatacolorのSpyder製品を対象とした「Spyder BLACK FRIDAYセール」を12月10日（木）まで開催している。期間中は公式オンラインストアでクーポンコードを入力すると、対象製品が20%OFFとなる。",
+   "date": "2026-12-01T05:30:00+00:00"
+  },
+  {
+   "key": "capa",
+   "title": "もれなく2千円キャッシュバック！ VANGUARDのバックパック22モデルがお得なキャンペーン",
+   "link": "https://getnavi.jp/capa/news/511683/",
+   "desc": "ガードフォースジャパンは、VANGUARD (バンガード) のバックパック「VEO METRO」「VEO LITE」両シリーズを対象としたキャッシュバックキャンペーンを開始しました。キャンペーン対象購入期間は2027年1...",
+   "date": "2026-12-01T02:15:15+00:00"
+  },
+  {
+   "key": "shasha",
+   "title": "鶴巻育子 個展「半径の庭」｜2026年12月4日～12月26日 ＠ふげん社（東京・目黒）",
+   "link": "https://www.kitamura.jp/shasha/article/photo-exhibition-123-20261201/",
+   "desc": "個展「半径の庭」 2026年12月4日（金）から12月26日（土）まで、東京・目黒のふげん社にて、鶴巻育子さんの個展「半径の庭」が開催されます。会期中には、ギャラリートークや作家本人によるギャラリーガイドツアーも開催され […]",
+   "date": "2026-12-01T02:00:13+00:00"
   },
   {
    "key": "petapixel",
@@ -73,34 +145,6 @@
    "date": "2026-11-30T15:40:13+00:00"
   },
   {
-   "key": "petapixel",
-   "title": "Mondo Robotics Beni Review: The Accident-Prone, Posterior-Filming Robot Sidekick",
-   "link": "https://petapixel.com/2026/11/30/mondo-robotics-beni-review-do-you-need-an-accident-prone-posterior-filming-robot-sidekick/",
-   "desc": "A few months ago on the PetaPixel Podcast, we had a great time talking about the upcoming Beni Robot from Mondo Robotics. This lit",
-   "date": "2026-11-30T15:00:07+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "大門美奈 写真展：わが酒瓶は立ちて待つ",
-   "link": "https://dc.watch.impress.co.jp/docs/news/exhibition/2160485.html",
-   "desc": "東京・銀座のCO-CO PHOTO SALONで、大門美奈さんの写真展「わが酒瓶は立ちて待つ」が開催される。会期は2026年12月2日（水）〜12月10日（木）。入場無料。",
-   "date": "2026-11-30T10:00:00+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "本日のお買い得商品 UlanziのMagSafe対応三脚とLEDライトがセール中",
-   "link": "https://dc.watch.impress.co.jp/docs/news/saleitem/2160577.html",
-   "desc": "Amazonで、UlanziのMagSafe対応スマートフォン三脚「MA60」が27%OFFの2,548円、同じくMagSafe対応のLEDライト「ML05」が21%OFFの3,405円となっている。",
-   "date": "2026-11-30T08:37:28+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "ヨドバシの11月上期のランキングで「X-T30III」が初めて首位に（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/11/11-10.html",
-   "desc": "CAPA CAMERA WEBに、ヨドバシカメラの11月上期のレンズ交換式カメラの売上トップ10が掲載されています。",
-   "date": "2026-11-30T08:37:28+00:00"
-  },
-  {
    "key": "capa",
    "title": "コンデジ売れ筋トップ10！ コダックC1が躍進、「VLOGCAM ZV-1 II」「IXY 650 m」もランクアップ【ヨドバシカメラ売れ筋ランキング】",
    "link": "https://getnavi.jp/capa/news/511603/",
@@ -108,39 +152,11 @@
    "date": "2026-11-30T08:15:36+00:00"
   },
   {
-   "key": "dcwatch",
-   "title": "H&Y「REVORING Mark II」に82-95mmサイズが追加 95mm径フィルターを複数のレンズで",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2159553.html",
-   "desc": "H&Y Filters Japan（株式会社レイクプラッツ）は、口径が異なる複数のレンズで1枚のフィルターを共用できるようにする可変式ステップリング「H&Y REVORING Mark II」の新サイズを11月26日（木）に発売した。",
-   "date": "2026-11-30T08:13:48+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "キャンペーン：H&Y公式サイトでアウトレット品が最大40%OFF 可変ND+CPLや角型フィルターホルダーなど",
-   "link": "https://dc.watch.impress.co.jp/docs/news/campaign/2160491.html",
-   "desc": "H&Y Filters Japan（株式会社レイクプラッツ）は、直販サイトで「ブラックフライデーセール」を開催している。期間は12月7日（月）まで。対象はアウトレット品に限られ、最大40%OFFで販売している。",
-   "date": "2026-11-30T07:43:45+00:00"
-  },
-  {
    "key": "shasha",
    "title": "極上のスナップ体験と絵作りの奥深さを再発見する「PENTAX KP」",
    "link": "https://www.kitamura.jp/shasha/ricoh/pentax-kp-2-20261130/",
    "desc": "はじめに 2017年の登場から時を経て、カメラのトレンドは大きく変わりました。しかし、今あえて愛機「PENTAX KP」を手にとってみると、当時の評価以上に“現代のストリートスナップ機”として完成度が高いことに気づかされ […]",
    "date": "2026-11-30T07:00:56+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "来年の日食や流星群を解説する『天文年鑑 2027年版』 星景・天体撮影の年間計画に",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2160466.html",
-   "desc": "株式会社誠文堂新光社は、『天文年鑑 2027年版』を12月10日（木）に発売する。価格は1,650円。",
-   "date": "2026-11-30T06:15:00+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "富士フイルム「X-T6」と「X-T5」のサイズとスペックの比較（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/11/x-t6x-t5.html",
-   "desc": "Fuji Rumorsに、富士フイルムの新しい「X-T6」と現行の「X-T5」のサイズの比較画像とスペックの比較表が掲載されています。",
-   "date": "2026-11-30T03:10:50+00:00"
   },
   {
    "key": "shasha",
@@ -162,20 +178,6 @@
    "link": "https://getnavi.jp/capa/news/511597/",
    "desc": "ヨドバシカメラ売れ筋ベストテン「デジタル一眼カメラ用交換レンズ」2026年11月上期ランキング ショッピングサイト「ヨドバシ・ドット・コム」と全国24店舗のヨドバシカメラでの売上を集計した11月上期の「デジタル一眼カメラ...",
    "date": "2026-11-29T08:15:50+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
-   "desc": "Fuji Rumorsに、富士フイルムの新しい望遠ズーム「XF50-140mmF2.8 II」の価格や重さなどのいくつかの追加情報が掲載されています。",
-   "date": "2026-11-29T04:52:22+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "富士フイルム「X-T6」と「XF50-140mmF2.8 R LM OIS WR II」のリーク画像（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/11/x-t6xf50-140mmf28-r-lm-ois-wr.html",
-   "desc": "Fuji Rumorsに、富士フイルム「X-T6」と「XF50-140mmF2.8 II」の初めてのリーク画像が掲載されています。",
-   "date": "2026-11-29T03:53:50+00:00"
   },
   {
    "key": "capa",
@@ -206,25 +208,11 @@
    "date": "2026-11-28T08:15:09+00:00"
   },
   {
-   "key": "digicame",
-   "title": "富士フイルム「X-T6」のスペックや価格に関する情報（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/11/x-t6-11.html",
-   "desc": "Fuji Rumorsに、富士フイルム「X-T6」のスペックや価格、新フイルムシミュレーションなどの情報が掲載されています。",
-   "date": "2026-11-28T08:07:16+00:00"
-  },
-  {
    "key": "shasha",
    "title": "大門美奈 写真展「わが酒瓶は立ちて待つ」｜2026年12月2日～12月10日 ＠CO-CO PHOTO SALON",
    "link": "https://www.kitamura.jp/shasha/article/photo-exhibition-122-20261128/",
    "desc": "写真展「わが酒瓶は立ちて待つ」 2026年12月2日（水）から12月10日（木）まで、東京・銀座のCO-CO PHOTO SALONにて、大門美奈さんの写真展「わが酒瓶は立ちて待つ」が開催されます。 本展では、酒場の風景 […]",
    "date": "2026-11-28T07:00:43+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "ソニーが1月にハイエンドカメラ（α7SIV？）を発表するのは確実？（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/11/1-46.html",
-   "desc": "SonyAlphaRumorsに、ソニーの1月の新製品発表に関する信憑性の高い情報が掲載されています。",
-   "date": "2026-11-28T02:13:37+00:00"
   },
   {
    "key": "shasha",
@@ -234,53 +222,11 @@
    "date": "2026-11-28T02:00:16+00:00"
   },
   {
-   "key": "digicame",
-   "title": "ニコン「D850」の生産終了が販売店に通知（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/11/d850-20.html",
-   "desc": "Nikon Rumorsに、ニコンのハイエンド一眼レフ「D850」の生産終了が通知されたという記事が掲載されています。",
-   "date": "2026-11-27T09:35:02+00:00"
-  },
-  {
    "key": "shasha",
    "title": "ファインダーをのぞくと写真が変わる｜上手さより、まなざし",
    "link": "https://www.kitamura.jp/shasha/leica/vision-over-skill-2-20261127/",
    "desc": "ファインダーをのぞくと、見え方が変わる ファインダーをのぞくようになると、撮れる写真が変わります。正確には、目の前の世界の見え方が変わり、相手や世界への関わり方が変わり、いつの間にか写真も変わっていた、そんな感覚でしょう […]",
    "date": "2026-11-27T07:00:23+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "ライカが12月3日に「Q3 43モノクローム」を発表？（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/11/123q3-43.html",
-   "desc": "Leica Rumorsに、ライカQ3 43モノクロームの発表日と価格に関する情報が掲載されています。",
-   "date": "2026-11-27T03:26:49+00:00"
-  },
-  {
-   "key": "capa",
-   "title": "Lensbabyも体験できる！ 水咲奈々さんが指導するポートレートワークショップ開催",
-   "link": "https://getnavi.jp/capa/news/511508/",
-   "desc": "写真家の水咲奈々さんが、2026年12月5日と2027年1月16日にポートレート・ワークショップを開催します。 どちらのワークショップも、参加者が1人ずつ順番にモデルを撮影する時間が設けられます。また、水咲...",
-   "date": "2026-11-27T02:15:35+00:00"
-  },
-  {
-   "key": "capa",
-   "title": "最大50％OFF！ AmazonブラックフライデーでSUNEASTとLexarのメモリーカードやSSDなど特価販売",
-   "link": "https://getnavi.jp/capa/news/511450/",
-   "desc": "旭東エレクトロニクスは、Amazonのビッグセール「ブラックフライデー」に参加。2026年11月27日からの先行セール、11月30日からの本セールにて、SUNEAST製品を最大50％OFF、Lexar製品を最大約35％O...",
-   "date": "2026-11-26T08:15:51+00:00"
-  },
-  {
-   "key": "shasha",
-   "title": "～ OM SYSTEM OM-3で広がる写真表現 ～ 多彩な機能と自由な視点｜平野はじめ",
-   "link": "https://www.kitamura.jp/shasha/omsystem/om-3-10-20261126/",
-   "desc": "はじめに ‘‘OM SYSTEM OM-3’’ こんなに身近に存在してたのに、なぜ今まで手にしなかったのだろう。 初めて使用してみた時の率直な感想を、OM-3をまだ触ったことがない方へ向けてお伝えできればと思っています。 […]",
-   "date": "2026-11-26T07:00:35+00:00"
-  },
-  {
-   "key": "shasha",
-   "title": "スタンダード機ながらハイスペックなニコン Z5II ～鉄道写真の世界II～",
-   "link": "https://www.kitamura.jp/shasha/nikon/z5ii-3-20261125/",
-   "desc": "Nikon Z5IIで味わう鉄道写真撮影 前回のニコンのミラーレス一眼『Z6III』の記事はご覧頂けたでしょうか。Z6IIIはプロ鉄道写真家である私が今現在、仕事や作品創りにメインとして大活躍しているカメラです。そのため […]",
-   "date": "2026-11-25T07:00:01+00:00"
   }
  ]
 }
