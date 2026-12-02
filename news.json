@@ -1,36 +1,153 @@
 {
- "updated": "2026-12-01T11:49:36+00:00",
- "failed": [
-  "digicame"
- ],
+ "updated": "2026-12-02T10:51:59+00:00",
+ "failed": [],
  "items": [
   {
+   "key": "dcwatch",
+   "title": "新開発のイメージセンサーを採用した「FUJIFILM X-T6」 AFに「距離マップ」を搭載 新フィルムシミュレーションも",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2161362.html",
+   "desc": "富士フイルムは、ミラーレスカメラ「FUJIFILM X-T6」を12月下旬に発売する。店頭予想価格は、ボディ単体が31万9,000円前後、標準ズームレンズ「フジノンレンズ XF16-50mmF2.8-4.8 R LM WR」が付属するレンズキットが38万3,0",
+   "date": "2026-12-02T10:33:10+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "富士フイルム「XF50-140mm F2.8」がII型に進化 約4割の軽量化に成功 フローティング機構で近接撮影にも強く",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2161363.html",
+   "desc": "富士フイルム株式会社は、大口径望遠ズームレンズ「XF50-140mmF2.8 R LM OIS WR II」を2月に発売する。従来モデルから小型・軽量化した。価格はオープン。",
+   "date": "2026-12-02T10:27:26+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "ソニー、真正性カメラソリューションを個人・プロ写真家にも拡大 Webレポートで共有できる「Camera Verify」提供開始",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2161360.html",
+   "desc": "ソニーは12月2日（水）、これまで報道機関向けに提供してきた真正性カメラソリューションの対象をプロおよび個人のフォトグラファーにも拡大し、静止画の真正性検証結果をWebレポートで共有できる「Camera Verify」の提供を開始した。",
+   "date": "2026-12-02T10:08:30+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "富士フイルムが「X-T6」を正式発表（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/x-t6-13.html",
+   "desc": "富士フイルムが、新開発の「X-Trans CMOS 6 HR」と「X-Processor 6」を搭載した第6世代機「X-T6」を正式に発表しました。",
+   "date": "2026-12-02T10:02:31+00:00"
+  },
+  {
    "key": "petapixel",
-   "title": "Apple Reportedly Repairing Cracked iPhone Duo Screens Rather Than Replacing the Set",
-   "link": "https://petapixel.com/2026/12/01/apple-reportedly-repairing-cracked-iphone-duo-screens-rather-than-replacing-the-set/",
-   "desc": "Apple is reportedly changing its approach to dealing with iPhone Duo devices that have suffered a cracked inner screen. [Read More",
-   "date": "2026-12-01T11:48:01+00:00"
+   "title": "Fujifilm X-T6 Review: Autofocus, Fujifilm’s Final Hurdle, Has Been Cleared",
+   "link": "https://petapixel.com/2026/12/02/fujifilm-x-t6-review-autofocus-fujifilms-final-hurdle-has-been-cleared/",
+   "desc": "The Fujifilm APS-C family of cameras is a vast and varied one, from the compact X100 series of companion cameras to the full-featu",
+   "date": "2026-12-02T10:01:18+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Fujifilm’s Shrunk-Down 50-140mm f/2.8 R LM OIS WR II Is All-Around Improved",
+   "link": "https://petapixel.com/2026/12/02/fujifilms-shrunk-down-50-140mm-f-2-8-r-lm-ois-wr-ii-is-all-around-improved/",
+   "desc": "Fujifilm has announced the XF50-140mm f/2.8 R LM OIS WR II, the second iteration of the mid- to telephoto zoom that features a lig",
+   "date": "2026-12-02T10:00:54+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "The Fujifilm X-T6 Features New Processor, Sensor, and Dramatically Improved Autofocus",
+   "link": "https://petapixel.com/2026/12/02/the-fujifilm-x-t6-features-new-processor-sensor-and-dramatically-improved-autofocus/",
+   "desc": "Fujifilm has announced the X-T6, the first in its sixth generation of X Series mirrorless cameras that features a newly developed ",
+   "date": "2026-12-02T10:00:46+00:00"
+  },
+  {
+   "key": "capa",
+   "title": "写真・映像作家を発掘するキヤノン「GRAPHGATE」第4回グランプリは、いぬさんに決定！ 会場からレポート",
+   "link": "https://getnavi.jp/capa/news/511739/",
+   "desc": "キヤノンマーケティングジャパンが主催する第4回「GRAPHGATE」グランプリ選考会が2026年11月28日、東京・品川のキヤノンホール Sで開かれた。 目次 GRAPHGATEとは？ 第4回グランプリは、いぬさんに決定...",
+   "date": "2026-12-02T09:15:22+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "ソニーが間もなく「α7SIII」をアップデートする？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/7siii.html",
+   "desc": "SonyAlphaRumorsに、ソニーがα7SIIIの新ファームウェアをリリースするという信憑性未確認の噂と、ソニーが1月に発表する新製品の予想が掲載されています。",
+   "date": "2026-12-02T08:05:57+00:00"
   },
   {
    "key": "dcwatch",
-   "title": "グランプリは初の2年連続受賞――「第17回高校生デジタルフォトコンテスト」受賞14作品が決定 「OM SYSTEM PLAZA」で作品展が開催",
-   "link": "https://dc.watch.impress.co.jp/docs/news/contest/2160947.html",
-   "desc": "日本工学院専門学校とOMデジタルソリューションズ株式会社は12月1日（火）、全国の高校生を対象とした「第17回高校生デジタルフォトコンテスト」の受賞14作品を発表した。12月17日（木）から28日（月）まで、「OM SYSTEM PLAZA」（東京都新宿区）で",
-   "date": "2026-12-01T08:54:05+00:00"
+   "title": "「フィルム写真に関する実態調査2026」の回答受付が開始 抽選で5名に「Kodak EKTACOLOR PRO 400」5本パックを進呈",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2161286.html",
+   "desc": "フィルム写真の情報発信などを行うFilm Focusは、「フィルム写真に関する実態調査2026」の回答受付を11月30日（月）に開始した。実施期間は12月31日（木）までで、結果の公表は2027年上旬を予定している。",
+   "date": "2026-12-02T07:41:06+00:00"
+  },
+  {
+   "key": "shasha",
+   "title": "ライカQ3 43 “Formula 1® Edition”｜元F1ドライバー・中野信治さんが語るF1の世界と写真の魅力",
+   "link": "https://www.kitamura.jp/shasha/leica/q3-43-formula-1-edition-20261202/",
+   "desc": "はじめに 2026年11月末、ライカQ３ 43 “Formula 1® Edition”の発売を記念したスペシャルトークイベントが、ライカ表参道店にて開催されました。ゲストは元F1ドライバーの中野信治さん。F1モナコグラ […]",
+   "date": "2026-12-02T07:00:07+00:00"
   },
   {
    "key": "dcwatch",
-   "title": "本日のお買い得商品 サンディスクの2TB外付けSSDが3割引で5万円台",
-   "link": "https://dc.watch.impress.co.jp/docs/news/saleitem/2160948.html",
-   "desc": "12月7日（月）までAmazonで実施中のブラックフライデーセールで、サンディスクの外付け2TB SSD「SDSSDE61-2T00-GH25」が通常価格31%OFFの5万280円で販売中だ。",
-   "date": "2026-12-01T08:47:54+00:00"
+   "title": "Insta360、持ち運べるE-inkデジタルフォトカード「Toast」 3.7インチ・6色表示に対応。重さ43gで最大195日間駆動",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2161245.html",
+   "desc": "Insta360 Japan株式会社は、持ち運べるE-inkデジタルフォトカード「Insta360 Toast」を12月1日（火）に発売した。価格は1万3,400円。",
+   "date": "2026-12-02T06:34:25+00:00"
   },
   {
    "key": "dcwatch",
-   "title": "撮影遠征に持ち出せるモカエキスプレスのセット THE NORTH FACEとBialettiのコラボ",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2160923.html",
-   "desc": "Bialetti Japan株式会社は、アウトドアブランド「THE NORTH FACE」とのコラボレーション第2弾として、「ザ・ノース・フェイス × ビアレッティ アドベンチャー コーヒーセット」などを12月4日（金）に発売する。いずれも数量限定。",
-   "date": "2026-12-01T08:30:00+00:00"
+   "title": "約3,500点の「キヤノンフォトコレクション」が公開拡充 品川で企画展「写真、そして紡がれる物語」も開催",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2161224.html",
+   "desc": "キヤノンマーケティングジャパン株式会社は12月2日（水）、「キヤノンフォトコレクション」の公開を拡充し、写真文化の継承・発展に向けた取り組みを強化すると発表した。",
+   "date": "2026-12-02T05:51:35+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "KODAK、写真を表示できる“スライドマウント型”スマートトラッカー",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2161208.html",
+   "desc": "株式会社SAEDAは、キーホルダー型のフォトディスプレイ＆スマートトラッカー「KODAK SLIDETAG」を11月24日（火）に発売した。価格は単品が6,400円、全8種セットが5万1,200円。",
+   "date": "2026-12-02T04:35:07+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "キヤノンEF→ハッセルブラッドXマウントカメラの電子マウントアダプター",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2161159.html",
+   "desc": "株式会社焦点工房は12月2日（水）、BORYOZAの電子マウントアダプター「EF-HX」を発売した。希望小売価格は13万1,100円。",
+   "date": "2026-12-02T03:19:20+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "キヤノンが2027年初頭に新しいフルサイズカメラを発表？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/2027-3.html",
+   "desc": "Canon Rumorsに、キヤノンの新しいEVF非搭載のフルサイズのカメラに関する噂が掲載されています。",
+   "date": "2026-12-02T02:51:39+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "The Fascinating Winners of the Royal Society Publishing Photography Competition 2026",
+   "link": "https://petapixel.com/2026/12/01/the-fascinating-winners-of-the-royal-society-publishing-photography-competition-2026/",
+   "desc": "A microscope image titled ‘(Dis)order in the Forest’ has been announced as the winner of the Royal Society Publishing Photography ",
+   "date": "2026-12-02T00:01:44+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Japan’s High School Photo Contest Winners Show Photography’s Bright Future",
+   "link": "https://petapixel.com/2026/12/01/japans-high-school-photo-contest-winners-show-photographys-bright-future/",
+   "desc": "OM Digital Solutions Co., Ltd. and the Nippon Institute of Technology have announced the 14 winners of the annual 17th High School",
+   "date": "2026-12-01T19:12:07+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Neurotech Startup Turns Brain-Implanted Pigeons Into Flying Cameras",
+   "link": "https://petapixel.com/2026/12/01/neurotech-startup-turns-brain-implanted-pigeons-into-flying-cameras/",
+   "desc": "Russian neurotechnology startup Neiry has a wild idea to transform aerial imaging: brain-implanted, remote-controlled pigeons equi",
+   "date": "2026-12-01T17:52:34+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Police Say Suspect Filmed Himself Stealing a Pair of Meta Smart Glasses",
+   "link": "https://petapixel.com/2026/12/01/police-say-suspect-filmed-himself-stealing-a-pair-of-meta-smart-glasses/",
+   "desc": "A suspected thief in Canada made a major slip-up during his bid to allegedly steal a pair of Meta smart glasses after he recorded ",
+   "date": "2026-12-01T16:39:55+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Building an On-the-Go Photo Kit With ProMaster",
+   "link": "https://petapixel.com/2026/12/01/building-an-on-the-go-photo-kit-with-promaster/",
+   "desc": "A good camera bag needs to do more than simply carry equipment. It should make it easy to bring the right gear, keep accessories o",
+   "date": "2026-12-01T16:00:17+00:00"
   },
   {
    "key": "capa",
@@ -40,20 +157,6 @@
    "date": "2026-12-01T08:15:08+00:00"
   },
   {
-   "key": "dcwatch",
-   "title": "キャンペーン：スウェーデン発「NYA-EVO」のアウトドア向けカメラバッグが15%引き",
-   "link": "https://dc.watch.impress.co.jp/docs/news/campaign/2160897.html",
-   "desc": "株式会社レイクプラッツは、H&Y Filters JAPANの直販サイトで「NYA-EVO製品 ブラックフライデーセール」を12月7日（月）まで開催している。スウェーデンのカメラバッグブランド「NYA-EVO」の製品を、最大15%引きで販売する。",
-   "date": "2026-12-01T08:00:00+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "キャンペーン：ニコンが「家族アルバム みてね」と初コラボ Z50II・Z5IIC購入者に“年割プラン”1年間無料",
-   "link": "https://dc.watch.impress.co.jp/docs/news/campaign/2160880.html",
-   "desc": "株式会社ニコンイメージングジャパンは12月1日（火）、株式会社MIXIが運営する写真・動画共有アプリ「家族アルバム みてね」と初めてタイアップし、「ニコンダイレクト限定 みてねプレミアム年割プラン無料キャンペーン」を開始した。対象期間は2027年3月31日（水",
-   "date": "2026-12-01T07:15:00+00:00"
-  },
-  {
    "key": "shasha",
    "title": "いつもの日常を引き寄せるキヤノン RF70-200mm F2.8 L IS USMの世界",
    "link": "https://www.kitamura.jp/shasha/canon/rf70-200mm-f2-8-l-is-usm-7-20261201/",
@@ -61,25 +164,11 @@
    "date": "2026-12-01T07:00:19+00:00"
   },
   {
-   "key": "dcwatch",
-   "title": "仙台うみの杜水族館で「ペンギンパレード」が本日スタート オウサマペンギンのヒナは今しか見られない貴重なふわふわ姿",
-   "link": "https://dc.watch.impress.co.jp/docs/news/event/2160732.html",
-   "desc": "仙台うみの杜水族館は、冬の風物詩「ペンギンパレード」を開始した。期間は12月1日（火）～2027年2月28日（日）。",
-   "date": "2026-12-01T06:44:58+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "三重県菰野町が「令和10年度観光ポスター」用の写真を公募 1次選考後に一般投票で決定",
-   "link": "https://dc.watch.impress.co.jp/docs/news/contest/2160840.html",
-   "desc": "三重県菰野町は、令和10年度に使用する観光ポスターの写真を12月28日（月）16時30分まで公募している。応募は専用Webフォームで受け付けている。",
-   "date": "2026-12-01T06:00:00+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "キャンペーン：カラー管理ツール「Datacolor Spyder」製品が20%OFFに",
-   "link": "https://dc.watch.impress.co.jp/docs/news/campaign/2160845.html",
-   "desc": "イメージビジョン株式会社は、DatacolorのSpyder製品を対象とした「Spyder BLACK FRIDAYセール」を12月10日（木）まで開催している。期間中は公式オンラインストアでクーポンコードを入力すると、対象製品が20%OFFとなる。",
-   "date": "2026-12-01T05:30:00+00:00"
+   "key": "digicame",
+   "title": "富士フイルム「X-T6」の新しい画像と追加情報（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/x-t6-12.html",
+   "desc": "Fuji Rumorsに、富士フイルム「X-T6」のシルバーボディのリーク画像と、スペックに関するいくつかの追加情報が掲載されています。",
+   "date": "2026-12-01T03:09:07+00:00"
   },
   {
    "key": "capa",
@@ -96,53 +185,18 @@
    "date": "2026-12-01T02:00:13+00:00"
   },
   {
-   "key": "petapixel",
-   "title": "Sony’s Newest Cinema Camera Is Officially Approved for Netflix",
-   "link": "https://petapixel.com/2026/11/30/sonys-newest-cinema-camera-is-officially-approved-for-netflix/",
-   "desc": "Perhaps unsurprisingly, Sony's new FX5 cinema camera, which finally started shipping this month following multiple delays, is offi",
-   "date": "2026-11-30T21:52:55+00:00"
+   "key": "digicame",
+   "title": "富士フイルム「X-T6」のAFはあらゆる面で格段に進化（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/x-t6af.html",
+   "desc": "Fuji Rumorsに、富士フイルム「X-T6」のダイナミックレンジやAFの改善に関する情報が掲載されています。",
+   "date": "2026-12-01T01:25:16+00:00"
   },
   {
-   "key": "petapixel",
-   "title": "As the New York Times Bans Photoshop, Capture One Touts Its AI-Optional Workflow",
-   "link": "https://petapixel.com/2026/11/30/as-the-new-york-times-bans-photoshop-capture-one-touts-its-ai-optional-workflow/",
-   "desc": "The photojournalism space is in upheaval after The New York Times told its contributors to stop using the latest version of Adobe ",
-   "date": "2026-11-30T20:44:51+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Make Your Voice Heard in the First-Ever Global Film Photography Survey",
-   "link": "https://petapixel.com/2026/11/30/make-your-voice-heard-in-the-first-ever-global-film-photography-survey/",
-   "desc": "For the past two years, PetaPixel has reported on a film photography survey produced by Kimiyasu Morikawa and FilmFocus that gives",
-   "date": "2026-11-30T20:40:16+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "20 of the Best Cyber Monday Deals for Photographers",
-   "link": "https://petapixel.com/2026/11/30/20-of-the-best-cyber-monday-deals-for-photographers/",
-   "desc": "Cyber Monday has arrived, bringing a ton of great deals for photographers. PetaPixel has picked out the 20 best deals we found, th",
-   "date": "2026-11-30T18:45:37+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "The Thypoch Voyager AF 24-50mm f/2.8 Is Now Available on Nikon Z-Mount",
-   "link": "https://petapixel.com/2026/11/30/the-thypoch-voyager-af-24-50mm-f-2-8-is-now-available-on-nikon-z-mount/",
-   "desc": "Thypoch has announced that the Voyager AF 24-50mm f/2.8 is being made available for Nikon Z mount cameras. Thypoch says that it ha",
-   "date": "2026-11-30T17:55:27+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Astrophotographers Fret After FCC Aproves Elon Musk’s Plan to Launch One Million Satellites",
-   "link": "https://petapixel.com/2026/11/30/astrophotographers-fret-after-fcc-aproves-elon-musks-plan-to-launch-one-million-satellites/",
-   "desc": "The U.S. Federal Communications Commission (FCC) has approved an application from SpaceX to deploy up to one million satellites in",
-   "date": "2026-11-30T17:24:09+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "A Filmmaker Made a Hyperlapse Inside GTA VI",
-   "link": "https://petapixel.com/2026/11/30/a-filmmaker-made-a-hyperlapse-inside-gta-vi/",
-   "desc": "A filmmaker has created a mesmerizing hyperlapse inside the new Grand Theft Auto VI game. [Read More]",
-   "date": "2026-11-30T15:40:13+00:00"
+   "key": "digicame",
+   "title": "ヨドバシの11月上期のランキングで「X-T30III」が初めて首位に（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/11/11-10.html",
+   "desc": "CAPA CAMERA WEBに、ヨドバシカメラの11月上期のレンズ交換式カメラの売上トップ10が掲載されています。",
+   "date": "2026-11-30T08:37:28+00:00"
   },
   {
    "key": "capa",
@@ -157,6 +211,13 @@
    "link": "https://www.kitamura.jp/shasha/ricoh/pentax-kp-2-20261130/",
    "desc": "はじめに 2017年の登場から時を経て、カメラのトレンドは大きく変わりました。しかし、今あえて愛機「PENTAX KP」を手にとってみると、当時の評価以上に“現代のストリートスナップ機”として完成度が高いことに気づかされ […]",
    "date": "2026-11-30T07:00:56+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "富士フイルム「X-T6」と「X-T5」のサイズとスペックの比較（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/11/x-t6x-t5.html",
+   "desc": "Fuji Rumorsに、富士フイルムの新しい「X-T6」と現行の「X-T5」のサイズの比較画像とスペックの比較表が掲載されています。",
+   "date": "2026-11-30T03:10:50+00:00"
   },
   {
    "key": "shasha",
@@ -180,6 +241,13 @@
    "date": "2026-11-29T08:15:50+00:00"
   },
   {
+   "key": "digicame",
+   "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
+   "desc": "Fuji Rumorsに、富士フイルムの新しい望遠ズーム「XF50-140mmF2.8 II」の価格や重さなどのいくつかの追加情報が掲載されています。",
+   "date": "2026-11-29T04:52:22+00:00"
+  },
+  {
    "key": "capa",
    "title": "最大4万円還元！ ソニー「αウィンターキャッシュバックキャンペーン2026」カメラとレンズ同時購入で還元額アップ",
    "link": "https://getnavi.jp/capa/news/511611/",
@@ -201,13 +269,6 @@
    "date": "2026-11-29T01:00:16+00:00"
   },
   {
-   "key": "capa",
-   "title": "一眼カメラ売れ筋トップ10！ 富士フイルム「X-T30 III」レンズキットが初の頂点に【ヨドバシカメラ売れ筋ランキング】",
-   "link": "https://getnavi.jp/capa/news/511547/",
-   "desc": "ヨドバシカメラ売れ筋ベストテン「デジタル一眼カメラ」2026年11月上期ランキング ショッピングサイト「ヨドバシ・ドット・コム」と全国24店舗のヨドバシカメラでの売上を集計した11月上期の「デジタル一眼カメラ」売上ランキ...",
-   "date": "2026-11-28T08:15:09+00:00"
-  },
-  {
    "key": "shasha",
    "title": "大門美奈 写真展「わが酒瓶は立ちて待つ」｜2026年12月2日～12月10日 ＠CO-CO PHOTO SALON",
    "link": "https://www.kitamura.jp/shasha/article/photo-exhibition-122-20261128/",
@@ -220,13 +281,6 @@
    "link": "https://www.kitamura.jp/shasha/article/leotax-f-20261128/",
    "desc": "はじめに 皆さんこんにちは。ライターのガンダーラ井上です。唐突ですが、映画の小道具でカメラが出てくるとドキッとしてしまい、俳優さんではなくカメラを凝視してしまったという経験はありませんか？ 本連載『映画の中の、あのカメラ […]",
    "date": "2026-11-28T02:00:16+00:00"
-  },
-  {
-   "key": "shasha",
-   "title": "ファインダーをのぞくと写真が変わる｜上手さより、まなざし",
-   "link": "https://www.kitamura.jp/shasha/leica/vision-over-skill-2-20261127/",
-   "desc": "ファインダーをのぞくと、見え方が変わる ファインダーをのぞくようになると、撮れる写真が変わります。正確には、目の前の世界の見え方が変わり、相手や世界への関わり方が変わり、いつの間にか写真も変わっていた、そんな感覚でしょう […]",
-   "date": "2026-11-27T07:00:23+00:00"
   }
  ]
 }
