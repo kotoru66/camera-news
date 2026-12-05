@@ -1,7 +1,44 @@
 {
- "updated": "2026-12-05T00:57:43+00:00",
- "failed": [],
+ "updated": "2026-12-05T09:03:26+00:00",
+ "failed": [
+  "digicame"
+ ],
  "items": [
+  {
+   "key": "dcwatch",
+   "title": "忘れられない1台～私の愛したデジタルカメラ～富士フイルム FinePix F31fd",
+   "link": "https://dc.watch.impress.co.jp/docs/reader/memory/2162158.html",
+   "desc": "",
+   "date": "2026-12-05T06:00:00+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "キヤノン「GRAPHGATE」第4回グランプリはいぬ氏に決定 淀川河川敷に集う人々の姿を記録",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2161792.html",
+   "desc": "キヤノンマーケティングジャパンは、写真・映像作家発掘オーディション「GRAPHGATE（グラフゲート）」のグランプリ選考会を11月28日（土）に東京・品川のキヤノンSタワーで開催した。",
+   "date": "2026-12-05T03:00:00+00:00"
+  },
+  {
+   "key": "capa",
+   "title": "一眼カメラ売れ筋トップ10！ OM SYSTEM「PEN」ダブルズームキットが初登場【ヨドバシカメラ売れ筋ランキング】",
+   "link": "https://getnavi.jp/capa/news/511958/",
+   "desc": "ヨドバシカメラ売れ筋ベストテン「デジタル一眼カメラ」2026年11月下期ランキング ショッピングサイト「ヨドバシ・ドット・コム」と全国24店舗のヨドバシカメラでの売上を集計した11月下期の「デジタル一眼カメラ」売上ランキ...",
+   "date": "2026-12-05T02:15:16+00:00"
+  },
+  {
+   "key": "shasha",
+   "title": "OM SYSTEM PEN｜毎日持ち歩きたくなるカメラ",
+   "link": "https://www.kitamura.jp/shasha/omsystem/pen-4-20261205/",
+   "desc": "はじめに こんにちは、フォトグラファーの鎌田風花です。 カメラを持つと、いつもの見慣れた道が少し違って見える。それを教えてくれたのが、私が初めて購入したカメラ、OLYMPUS PENでした。 デザインと使いやすさを第一に […]",
+   "date": "2026-12-05T02:00:12+00:00"
+  },
+  {
+   "key": "capa",
+   "title": "ニコンがF2.8通しの超広角ズームレンズ「NIKKOR Z DX 8-16mm f/2.8 VR」開発発表！ 12-24mm相当をカバー",
+   "link": "https://getnavi.jp/capa/news/512025/",
+   "desc": "ニコンは、APS-Cサイズ (DXフォーマット) に対応する超広角ズームレンズ「NIKKOR Z DX 8-16mm f/2.8 VR」の開発を発表しました。 「NIKKOR Z DX 8-16mm f/2...",
+   "date": "2026-12-05T01:15:52+00:00"
+  },
   {
    "key": "dcwatch",
    "title": "岡嶋和幸の「あとで買う」 2,045点目：スライドマウントがモチーフのスマートトラッカー - デジカメ Watch",
@@ -50,13 +87,6 @@
    "link": "https://petapixel.com/2026/12/04/nasa-satellite-photo-reveals-the-remarkable-grid-pattern-across-americas-great-plains/",
    "desc": "A striking satellite image captured by NASA shows the distinctive checkerboard pattern of farmland that stretches across the Great",
    "date": "2026-12-04T15:37:26+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "富士フイルム「X-T6」はAF性能が格段に向上した同社で最も完成度の高いカメラ（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/x-t6-14.html",
-   "desc": "PetaPixelに、富士フイルムの初めての第6世代機「X-T6」のレビューが掲載されています。",
-   "date": "2026-12-04T15:01:12+00:00"
   },
   {
    "key": "petapixel",
@@ -122,27 +152,6 @@
    "date": "2026-12-04T07:00:00+00:00"
   },
   {
-   "key": "dcwatch",
-   "title": "フルサイズセンサーの「ライカQ3 43」にモノクロ専用モデル ダニエル・アーシャム氏デザインの999台限定品も",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2162013.html",
-   "desc": "ライカカメラ社は、レンズ一体型カメラ「ライカQ3 43」のバリエーションモデル2製品を12月4日（金）に発売した。",
-   "date": "2026-12-04T06:47:12+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "ライカM EV1に35mm・50mmレンズとのセット コンパクトなズミクロンとの組み合わせ",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2162031.html",
-   "desc": "ライカカメラジャパンは、電子ビューファインダー（EVF）を内蔵したM型カメラ「ライカM EV1」に、35mmまたは50mmのMレンズを組み合わせたセット2種類を12月12日（土）に発売する。",
-   "date": "2026-12-04T06:35:33+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "ライカが「Q3 43 モノクローム」を正式発表（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/q3-43-2.html",
-   "desc": "ライカがQ3シリーズの新しいモノクロカメラ「Q3 43モノクローム」を正式に発表しました。",
-   "date": "2026-12-04T04:30:54+00:00"
-  },
-  {
    "key": "capa",
    "title": "最新ミラーレス「X-T6」を試せる！ 富士フイルムXシリーズ15周年記念イベント「EXPERIENCE 2026」開催",
    "link": "https://getnavi.jp/capa/news/511910/",
@@ -162,20 +171,6 @@
    "link": "https://getnavi.jp/capa/news/511753/",
    "desc": "2026年11月28日、ニコン本社/イノベーションセンターにて「第74回ニッコールフォトコンテスト」の授賞式が開催されました。受賞者のコメントと審査員の講評をお伝えします。 目次 Web部門「自由」金賞『ソーダ水の中を』...",
    "date": "2026-12-03T08:15:53+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "ニコンが「Z DX 8-16mm f/2.8 VR」の開発を発表（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/z-dx-8-16mm-f28-vr.html",
-   "desc": "ニコンが、APS-C対応の大口径広角ズーム「Z DX 8-16mm f/2.8 VR」の開発を発表しました。",
-   "date": "2026-12-03T07:34:33+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "ニコンが「Z70」を正式発表（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/z70-3.html",
-   "desc": "ニコンが4102万画素センサーを採用したAPS-Cカメラ「Z70」を正式に発表しました。",
-   "date": "2026-12-03T07:14:51+00:00"
   },
   {
    "key": "shasha",
@@ -199,39 +194,11 @@
    "date": "2026-12-03T02:00:51+00:00"
   },
   {
-   "key": "digicame",
-   "title": "富士フイルムが1億8000万画素センサーを採用した新型カメラの開発を発表（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/18000-1.html",
-   "desc": "富士フイルムが「X Summit Paris 2026」の最後に、1億8000万画素センサーを採用した新型カメラの開発に関するティーザーを公開しました。",
-   "date": "2026-12-02T10:51:50+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "富士フイルムが「XF50-140mmF2.8 R LM OIS WR II」を正式発表（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/xf50-140mmf28-r-lm-ois-wr-ii.html",
-   "desc": "富士フイルムが大幅に小型軽量化された大口径望遠ズーム「XF50-140mmF2.8 R LM OIS WR II」を正式に発表しました。",
-   "date": "2026-12-02T10:33:56+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "富士フイルムが「X-T6」を正式発表（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/x-t6-13.html",
-   "desc": "富士フイルムが、新開発の「X-Trans CMOS 6 HR」と「X-Processor 6」を搭載した第6世代機「X-T6」を正式に発表しました。",
-   "date": "2026-12-02T10:02:31+00:00"
-  },
-  {
    "key": "capa",
    "title": "写真・映像作家を発掘するキヤノン「GRAPHGATE」第4回グランプリは、いぬさんに決定！ 会場からレポート",
    "link": "https://getnavi.jp/capa/news/511739/",
    "desc": "キヤノンマーケティングジャパンが主催する第4回「GRAPHGATE」グランプリ選考会が2026年11月28日、東京・品川のキヤノンホール Sで開かれた。 目次 GRAPHGATEとは？ 第4回グランプリは、いぬさんに決定...",
    "date": "2026-12-02T09:15:22+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "ソニーが間もなく「α7SIII」をアップデートする？（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/7siii.html",
-   "desc": "SonyAlphaRumorsに、ソニーがα7SIIIの新ファームウェアをリリースするという信憑性未確認の噂と、ソニーが1月に発表する新製品の予想が掲載されています。",
-   "date": "2026-12-02T08:05:57+00:00"
   },
   {
    "key": "shasha",
@@ -241,25 +208,11 @@
    "date": "2026-12-02T07:00:07+00:00"
   },
   {
-   "key": "capa",
-   "title": "全国36路線の鉄道撮影ポイントを紹介したガイドブック 長根広和『ニッポン鉄道絶景攻略ガイド』",
-   "link": "https://getnavi.jp/capa/news/511712/",
-   "desc": "鉄道写真家・長根広和さんによる書籍『ニッポン鉄道絶景攻略ガイド』が発売されました。 路線別の撮影ポイントを紹介した鉄道撮影のロケーションガイドブックです。全国の36路線から、1路線につき4〜5か所の撮影ポイ...",
-   "date": "2026-12-01T08:15:08+00:00"
-  },
-  {
    "key": "shasha",
    "title": "いつもの日常を引き寄せるキヤノン RF70-200mm F2.8 L IS USMの世界",
    "link": "https://www.kitamura.jp/shasha/canon/rf70-200mm-f2-8-l-is-usm-7-20261201/",
    "desc": "はじめに 今回ご紹介するのはキヤノンの大口径望遠レンズ「RF70-200mm F2.8 L IS USM」です。望遠レンズというと野鳥や風景、大きなボケを生かした人物撮影で活躍するイメージが強いかもしれません。レンズ本体 […]",
    "date": "2026-12-01T07:00:19+00:00"
-  },
-  {
-   "key": "capa",
-   "title": "もれなく2千円キャッシュバック！ VANGUARDのバックパック22モデルがお得なキャンペーン",
-   "link": "https://getnavi.jp/capa/news/511683/",
-   "desc": "ガードフォースジャパンは、VANGUARD (バンガード) のバックパック「VEO METRO」「VEO LITE」両シリーズを対象としたキャッシュバックキャンペーンを開始しました。キャンペーン対象購入期間は2027年1...",
-   "date": "2026-12-01T02:15:15+00:00"
   },
   {
    "key": "shasha",
@@ -274,13 +227,6 @@
    "link": "https://www.kitamura.jp/shasha/ricoh/pentax-kp-2-20261130/",
    "desc": "はじめに 2017年の登場から時を経て、カメラのトレンドは大きく変わりました。しかし、今あえて愛機「PENTAX KP」を手にとってみると、当時の評価以上に“現代のストリートスナップ機”として完成度が高いことに気づかされ […]",
    "date": "2026-11-30T07:00:56+00:00"
-  },
-  {
-   "key": "shasha",
-   "title": "中野耕志 写真展「JETBIRDER」2026年12月～2027年1月＠ニコンプラザ東京・大阪",
-   "link": "https://www.kitamura.jp/shasha/article/photo-exhibition-121-20261130/",
-   "desc": "中野耕志 写真展「JETBIRDER」 大きな翼を巧みに操り、自由に空を飛ぶ飛行機や野鳥。彼らの世界に少しでも近づきたくて、ファインダーを通して翼を持つ美しきものを撮影してきました。飛行機にしても野鳥にしても、そのもの自 […]",
-   "date": "2026-11-30T02:00:32+00:00"
   }
  ]
 }
