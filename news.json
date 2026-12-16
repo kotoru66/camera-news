@@ -1,22 +1,64 @@
 {
- "updated": "2026-12-16T12:23:11+00:00",
+ "updated": "2026-12-16T21:43:49+00:00",
  "failed": [
-  "shasha"
+  "digicame"
  ],
  "items": [
   {
    "key": "petapixel",
-   "title": "There’s a DSLR Camera in GTA VI – Here’s How You Get It",
-   "link": "https://petapixel.com/2026/12/16/theres-a-dslr-camera-in-gta-vi-heres-how-you-get-it/",
-   "desc": "Grand Theft Auto VI is one of the largest, most complex, and most richly textured games that's ever been released, and even though",
-   "date": "2026-12-16T11:46:46+00:00"
+   "title": "Modular Power Bank Lets You Choose Between Power and Portability",
+   "link": "https://petapixel.com/2026/12/16/modular-power-bank-lets-you-choose-between-power-and-portability/",
+   "desc": "Power banks are useful, but higher capacity usually means a bulkier, heavier charger. The TROZK T3 takes a different approach with",
+   "date": "2026-12-16T21:00:08+00:00"
   },
   {
    "key": "petapixel",
-   "title": "Man Arrested for Sharing AI Image That Prompted University Lockdown",
-   "link": "https://petapixel.com/2026/12/16/man-arrested-for-sharing-ai-image-that-prompted-university-lockdown/",
-   "desc": "A man has been arrested for sharing an AI-generated image of a person with a rifle that led to the lockdown of a U.S. university l",
-   "date": "2026-12-16T10:47:39+00:00"
+   "title": "PolarPro’s New LiteChaser II iPhone Filters Have a Strength Dial",
+   "link": "https://petapixel.com/2026/12/16/polarpros-new-litechaser-ii-iphone-filters-have-a-strength-dial/",
+   "desc": "PolarPro is updating its LiteChaser iPhone camera filter system with Edition II, a new generation featuring a more compact square ",
+   "date": "2026-12-16T19:00:29+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Timex Is Selling You the Idea of an Analog Life Using AI Slop",
+   "link": "https://petapixel.com/2026/12/16/timex-is-selling-you-the-idea-of-an-analog-life-using-ai-slop/",
+   "desc": "In a move dripping with irony, global watch brand Timex has launched a new \"Analog Life\" campaign that is anything but analog and ",
+   "date": "2026-12-16T18:00:36+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Godox’s Compact $49 Thermal Printer Prints Stickers, Labels, and More",
+   "link": "https://petapixel.com/2026/12/16/godoxs-compact-49-thermal-printer-prints-stickers-labels-and-more/",
+   "desc": "Godox is expanding beyond lighting with the P300, a compact black-and-white thermal printer designed to turn smartphone photos int",
+   "date": "2026-12-16T17:37:40+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "How Two Producers Run Multiple OBSBOT Cameras at Live Events",
+   "link": "https://petapixel.com/2026/12/16/how-two-producers-run-multiple-obsbot-cameras-at-live-events/",
+   "desc": "Director and producer Cade Hannan had three jobs at a recent conference in London. The presentations in the main hall needed to be",
+   "date": "2026-12-16T16:57:19+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop",
+   "link": "https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/",
+   "desc": "In response to growing demands from photographers and organizations, Adobe has introduced a new setting in Lightroom and Photoshop",
+   "date": "2026-12-16T15:08:09+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Sony a7 IV Has a Security Flaw That Could Allow Camera Authentication Keys to Be Stolen",
+   "link": "https://petapixel.com/2026/12/16/sony-a7-iv-has-a-security-flaw-that-could-allow-camera-authentication-keys-to-be-stolen/",
+   "desc": "A security researcher has discovered a vulnerability in the Sony a7 IV that allows its C2PA authentication keys to be extracted in",
+   "date": "2026-12-16T14:54:03+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Michigan Sues Meta Over Profits From Scam Ads on Facebook and Instagram",
+   "link": "https://petapixel.com/2026/12/16/michigan-sues-meta-over-profits-from-scam-ads-on-facebook-and-instagram/",
+   "desc": "Michigan has sued Meta, accusing the company of knowingly profiting from scam ads on Facebook and Instagram, while misleading user",
+   "date": "2026-12-16T13:36:34+00:00"
   },
   {
    "key": "capa",
@@ -61,6 +103,13 @@
    "date": "2026-12-16T07:15:52+00:00"
   },
   {
+   "key": "shasha",
+   "title": "パナソニック LUMIX S 20mm F2.5レビュー｜軽量フルサイズで街を歩く。日常の記録に最適なレンズ",
+   "link": "https://www.kitamura.jp/shasha/panasonic/lumix-s-20mm-f2-5-20261216/",
+   "desc": "はじめに 手のひらにすっぽりと収まる小さなレンズを1本、いつものボディに装着して街へ出る。 それだけで、見慣れた散歩道がいつもとちょっと違って見えてくるから不思議です。 今回ご紹介するのは、パナソニック LUMIX Sレ […]",
+   "date": "2026-12-16T07:00:18+00:00"
+  },
+  {
    "key": "dcwatch",
    "title": "Nextorage、14ポート & 140W給電のThunderbolt 5ドック UHS-II SDスロット、HDMI出力なども搭載",
    "link": "https://dc.watch.impress.co.jp/docs/news/2165332.html",
@@ -96,67 +145,11 @@
    "date": "2026-12-16T05:00:00+00:00"
   },
   {
-   "key": "digicame",
-   "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/post-1976.html",
-   "desc": "SonyAlphaRumorsに、ソニーが間もなく新しい積層型センサーを発表するという情報が掲載されています。",
-   "date": "2026-12-16T03:16:55+00:00"
-  },
-  {
    "key": "capa",
    "title": "ライカとビリンガムがカメラバッグを共同開発！ シックなブリティッシュスタイルの「ライカSLカメラ用バッグ ビリンガム」「ライカM/Qカメラ用バッグ ビリンガム」",
    "link": "https://getnavi.jp/capa/news/512618/",
    "desc": "ライカカメラは、英国の名門カメラバッグメーカー・ビリンガムと共同開発したカメラバッグ「ライカSLカメラ用バッグ ビリンガム」と「ライカM/Qカメラ用バッグ ビリンガム」を2026年12月に発売する。カラーは、ブラック、セ...",
    "date": "2026-12-16T02:15:26+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "OM System in 2026: We Need More Than This",
-   "link": "https://petapixel.com/2026/12/15/om-system-in-2026-we-need-more-than-this/",
-   "desc": "OM System had a very quiet year. In fairness, the one new camera the company released is worth celebrating, but is one new camera ",
-   "date": "2026-12-15T22:30:44+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "10 Gifts for Photographers Under $100 That Beat a Lens Mug",
-   "link": "https://petapixel.com/2026/12/15/10-gifts-for-photographers-under-100-that-beat-a-lens-mug/",
-   "desc": "Every photographer knows the lens-shaped coffee mug. At some point, it becomes an unofficial rite of passage, whether they actuall",
-   "date": "2026-12-15T21:47:42+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "RØDE NTH-50 Wireless Headphones Review: Mostly Hits the High Notes",
-   "link": "https://petapixel.com/2026/12/15/rode-nth-50-wireless-headphones-review-mostly-hits-the-high-notes/",
-   "desc": "These days, RØDE is most well known for its wireless lav microphones, which are among the best in the industry, but for the past s",
-   "date": "2026-12-15T20:14:25+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "What Xiaomi and Leica Have Learned From Each Other About Photography",
-   "link": "https://petapixel.com/2026/12/15/what-xiaomi-and-leica-have-learned-from-each-other-about-photography/",
-   "desc": "Xiaomi and Leica started working together in 2021 with the goal of pairing a phone maker’s fast product cycle with a century of ph",
-   "date": "2026-12-15T20:00:48+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Upscale to 4K, Denoise, Deblur, and Restore Old or Low-Light Videos With Aiarty",
-   "link": "https://petapixel.com/2026/12/15/upscale-to-4k-denoise-deblur-and-restore-old-or-low-light-videos-with-aiarty/",
-   "desc": "A 720p portrait clip can fall short once it lands on a 4K timeline. So can footage recorded in dim light at ISO 6400 (a high light",
-   "date": "2026-12-15T19:18:00+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "This Film-Loving iPhone Camera App Simulates 14.7 Billion Silver Halide Crystals",
-   "link": "https://petapixel.com/2026/12/15/this-film-loving-iphone-camera-app-simulates-14-7-billion-silver-halide-crystals/",
-   "desc": "A new iPhone photography app takes an unusually literal approach to film emulation. Called AaronFilm, it recreates the physical pr",
-   "date": "2026-12-15T19:00:44+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
-   "desc": "リコーが、GR IVシリーズの価格改定（値上げ）をアナウンスしています。",
-   "date": "2026-12-15T09:25:24+00:00"
   },
   {
    "key": "capa",
@@ -166,11 +159,11 @@
    "date": "2026-12-15T08:15:47+00:00"
   },
   {
-   "key": "digicame",
-   "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/1-47.html",
-   "desc": "DigitalCameraWorldに、ハッセルブラッドの小型センサーを採用した新型カメラに関する記事が掲載されています。",
-   "date": "2026-12-15T07:59:13+00:00"
+   "key": "shasha",
+   "title": "120gの足取り。フォクトレンダー SEPTON 40mm F2 Aspherical VMと歩いた秋",
+   "link": "https://www.kitamura.jp/shasha/voigtlander/septon-40mm-f2-aspherical-vm-20261215/",
+   "desc": "はじめに 120g。数字だけ見ると頼りないが、ライカM11-Pに載せて歩き出すと、足取りまで軽くなるから不思議である。Voigtlander SEPTON 40mm F2 Aspherical VMを連れ出したのは、この […]",
+   "date": "2026-12-15T06:00:58+00:00"
   },
   {
    "key": "capa",
@@ -187,11 +180,11 @@
    "date": "2026-12-14T08:45:54+00:00"
   },
   {
-   "key": "digicame",
-   "title": "DPReviewプロダクト･オブ･ザ・イヤー2026は「シグマ50-120mm F2.8 DC OS」が受賞（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/dpreview202650-120mm-f28-dc-os.html",
-   "desc": "DPReviewで、同誌の2026年プロダクトオブ・ザ・イヤーが発表されています。",
-   "date": "2026-12-14T08:26:34+00:00"
+   "key": "shasha",
+   "title": "富士フイルム XF400mmF4.5 R LM OIS WR｜大きい、重い、高いを打ち破る新世代超望遠レンズ",
+   "link": "https://www.kitamura.jp/shasha/fujifilm/xf400mmf4-5-r-lm-ois-wr-2-20261214/",
+   "desc": "はじめに 今回は新発売になった富士フイルム XF400mmF4.5 R LM OIS WRでの撮りおろし作品と使用感をお伝えしたい。FUJINON XF400mmは一言でいうと新世代超望遠レンズ。今までの超望遠レンズの概 […]",
+   "date": "2026-12-14T07:00:32+00:00"
   },
   {
    "key": "capa",
@@ -201,32 +194,39 @@
    "date": "2026-12-14T02:15:26+00:00"
   },
   {
-   "key": "digicame",
-   "title": "PetaPixelが選んだ2026年のベスト&ワーストのカメラとレンズ（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/2026-10.html",
-   "desc": "PetaPixelに、レビュアーのジョーダン氏とクリス氏が選ぶ2026年のベスト&ワーストのカメラのレンズのリストが掲載されています。",
-   "date": "2026-12-13T10:09:53+00:00"
+   "key": "shasha",
+   "title": "リコー GRをめぐる冒険",
+   "link": "https://www.kitamura.jp/shasha/ricoh/gr-series-20261213/",
+   "desc": "はじめに リコー GR IVを手に、銀座を二時間ほど歩いてスナップを撮った。まだ半袖の姿もあるのに光は冬に近い。影が傾き、街の表情が豊かになっていて、いつもよりシャッターを多く切った。足が痛む。慣れない靴を履いてきたから […]",
+   "date": "2026-12-13T01:00:06+00:00"
   },
   {
-   "key": "digicame",
-   "title": "富士フイルム「X-T6」はAFは大きく進化したが画質はX-T5とほぼ同じ（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/x-t6-15.html",
-   "desc": "CAMERALABSに、富士フイルムの新世代機「X-T6」のレビューが掲載されています。",
-   "date": "2026-12-12T16:19:33+00:00"
+   "key": "shasha",
+   "title": "新宿 北村写真機店のカウンターで、お薦めライカを味わい尽くす｜Vol.051 ライカM3 ブラックペイント・ラストロット",
+   "link": "https://www.kitamura.jp/shasha/leica/at-the-counter-of-kitamuracamera-50-20261212/",
+   "desc": "はじめに 皆さんこんにちは。ライターのガンダーラ井上です。新宿 北村写真機店の6階にあるヴィンテージサロンのカウンターで、ライカをよく知るコンシェルジュお薦めの一品を見て、触らせていただけるという有り難い企画、『新宿 北 […]",
+   "date": "2026-12-12T02:00:31+00:00"
   },
   {
-   "key": "digicame",
-   "title": "ライカが認証機関に未発表カメラ（M12？）を登録、発表は2027年2月？（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/m12-5.html",
-   "desc": "相机Betaに、ライカの未発表カメラの登録情報が掲載されています。",
-   "date": "2026-12-12T08:00:50+00:00"
+   "key": "shasha",
+   "title": "OM SYSTEM PENで撮る旅と日々｜クキモトノリコ",
+   "link": "https://www.kitamura.jp/shasha/omsystem/pen-3-20261211/",
+   "desc": "はじめに OLYMPUSからOM SYSTEMとなって初めての、待望の新型PEN！このカメラの登場を待っていた方は多かったようで、予約受付開始後すぐに予想を上回る受注があったと聞きます。もはや、「みんな待っていたPEN」 […]",
+   "date": "2026-12-11T07:00:56+00:00"
   },
   {
-   "key": "digicame",
-   "title": "ハッセルブラッドが12月17日の新レンズ発表を予告（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/1217.html",
-   "desc": "ハッセルブラッドが新しいXCDシリーズの新レンズの発表を予告するティーザーを公開しています。",
-   "date": "2026-12-11T09:13:14+00:00"
+   "key": "shasha",
+   "title": "富士フイルム X-M5 × XF23mmF2.8 R WRで巡るタイ北部の秘境｜三田崇博 海外撮影記",
+   "link": "https://www.kitamura.jp/shasha/fujifilm/xf23mmf2-8-r-wr-2-20261210/",
+   "desc": "はじめに こんにちは。旅写真家の三田崇博です。 今回は富士フイルムのコンパクトなミラーレスカメラ「X-M5」に「XF23mmF2.8 R WR」を組み合わせた超軽量システムを携え、タイ北部のまだ見ぬ絶景を求めて旅に出まし […]",
+   "date": "2026-12-10T07:00:24+00:00"
+  },
+  {
+   "key": "shasha",
+   "title": "相原正明 写真展「Earthrait」2026年12月1日 ～ 2027年1月10日 ＠LUMIX BASE TOKYO",
+   "link": "https://www.kitamura.jp/shasha/article/photo-exhibition-124-20261210/",
+   "desc": "相原正明 写真展 「Earthrait」光彩の大陸 オーストラリア LUMIX S1R・S1RII・S5IIで撮影したオーストラリアのランドスケープ作品 1988年、オートバイでオーストラリア大陸を一周した。そこで待って […]",
+   "date": "2026-12-10T02:00:52+00:00"
   }
  ]
 }
