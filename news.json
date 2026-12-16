@@ -1,62 +1,146 @@
 {
- "updated": "2026-12-15T05:05:41+00:00",
+ "updated": "2026-12-16T01:10:30+00:00",
  "failed": [],
  "items": [
   {
-   "key": "dcwatch",
-   "title": "重さ153gで1,200ルーメンのソーラー充電LEDランタン 最長400時間点灯のGlocusent「C13」",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2164895.html",
-   "desc": "GLOCUSENT CO., LTDは、ソーラー充電式のLEDランタン「C13」をAmazonで販売している。価格は2,299円。",
-   "date": "2026-12-15T05:00:00+00:00"
+   "key": "petapixel",
+   "title": "OM System in 2026: We Need More Than This",
+   "link": "https://petapixel.com/2026/12/15/om-system-in-2026-we-need-more-than-this/",
+   "desc": "OM System had a very quiet year. In fairness, the one new camera the company released is worth celebrating, but is one new camera ",
+   "date": "2026-12-15T22:30:44+00:00"
   },
   {
    "key": "dcwatch",
-   "title": "新レンズ発表が予想されるHasselblad、今週末に体験会を開催 10月にオープンした東京・表参道の直営店で",
-   "link": "https://dc.watch.impress.co.jp/docs/news/event/2164883.html",
-   "desc": "Hasselblad製品のタッチ＆トライが、12月19日（土）に東京・表参道の「DJI | Hasselblad Authorized Concept Store 東京表参道」で開催される。主催は日本総代理店の株式会社セキド。参加無料で予約は不要。",
-   "date": "2026-12-15T04:30:00+00:00"
+   "title": "岡嶋和幸の「あとで買う」 2,056点目：何でも吹き飛ばせる？ターボジェットブロアー - デジカメ Watch",
+   "link": "https://dc.watch.impress.co.jp/docs/column/okajima/2165087.html",
+   "desc": "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお",
+   "date": "2026-12-15T22:00:00+00:00"
   },
   {
    "key": "dcwatch",
-   "title": "ノートPCと上下2画面構成にできる薄型モバイルモニタースタンド",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2164888.html",
-   "desc": "サンワサプライ株式会社は12月15日（火）、薄型モバイルモニタースタンド「200-STN109」を発売した。販売価格は6,480円。",
-   "date": "2026-12-15T04:13:12+00:00"
+   "title": "「ライカ・オスカー・バルナックアワード」授賞式レポート 本社工場での見学も 張り革の切り出しやヘリコイドの研磨など",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2164595.html",
+   "desc": "ライカカメラ社は、2026年の「ライカ・オスカー・バルナックアワード」の授賞式を10月8日にドイツ・ウェッツラーの本社で開催した。ここでは各賞の概要と受賞作品の話題に加え、滞在中に参加したライカ本社内の工場見学ツアーについてもレポートする。",
+   "date": "2026-12-15T22:00:00+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "10 Gifts for Photographers Under $100 That Beat a Lens Mug",
+   "link": "https://petapixel.com/2026/12/15/10-gifts-for-photographers-under-100-that-beat-a-lens-mug/",
+   "desc": "Every photographer knows the lens-shaped coffee mug. At some point, it becomes an unofficial rite of passage, whether they actuall",
+   "date": "2026-12-15T21:47:42+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "RØDE NTH-50 Wireless Headphones Review: Mostly Hits the High Notes",
+   "link": "https://petapixel.com/2026/12/15/rode-nth-50-wireless-headphones-review-mostly-hits-the-high-notes/",
+   "desc": "These days, RØDE is most well known for its wireless lav microphones, which are among the best in the industry, but for the past s",
+   "date": "2026-12-15T20:14:25+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "What Xiaomi and Leica Have Learned From Each Other About Photography",
+   "link": "https://petapixel.com/2026/12/15/what-xiaomi-and-leica-have-learned-from-each-other-about-photography/",
+   "desc": "Xiaomi and Leica started working together in 2021 with the goal of pairing a phone maker’s fast product cycle with a century of ph",
+   "date": "2026-12-15T20:00:48+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Upscale to 4K, Denoise, Deblur, and Restore Old or Low-Light Videos With Aiarty",
+   "link": "https://petapixel.com/2026/12/15/upscale-to-4k-denoise-deblur-and-restore-old-or-low-light-videos-with-aiarty/",
+   "desc": "A 720p portrait clip can fall short once it lands on a 4K timeline. So can footage recorded in dim light at ISO 6400 (a high light",
+   "date": "2026-12-15T19:18:00+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "This Film-Loving iPhone Camera App Simulates 14.7 Billion Silver Halide Crystals",
+   "link": "https://petapixel.com/2026/12/15/this-film-loving-iphone-camera-app-simulates-14-7-billion-silver-halide-crystals/",
+   "desc": "A new iPhone photography app takes an unusually literal approach to film emulation. Called AaronFilm, it recreates the physical pr",
+   "date": "2026-12-15T19:00:44+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Mr. Ding Teases Contax G to Panasonic L-Mount Adapter",
+   "link": "https://petapixel.com/2026/12/15/mr-ding-teases-contax-g-to-panasonic-l-mount-adapter/",
+   "desc": "Mr. Ding Studio has been busy with Contax G developments lately, including a new teaser for a Contax G to Panasonic L-Mount adapte",
+   "date": "2026-12-15T18:00:53+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "UK City to Fine People Who Use Smart Glasses to Record Others Without Consent",
+   "link": "https://petapixel.com/2026/12/15/uk-city-to-fine-people-who-use-smart-glasses-to-record-others-without-consent/",
+   "desc": "A city in the U.K. has imposed new rules on people who film others surreptitiously with Meta smart glasses after vulnerable people",
+   "date": "2026-12-15T17:59:18+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
+   "desc": "リコーが、GR IVシリーズの価格改定（値上げ）をアナウンスしています。",
+   "date": "2026-12-15T09:25:24+00:00"
   },
   {
    "key": "dcwatch",
-   "title": "イベントレポート：写真家7名のトークや最新レンズを借りてのモデル撮影など 「GANREF MEET 2026 Winter」開催レポート",
-   "link": "https://dc.watch.impress.co.jp/docs/news/eventreport/2164854.html",
-   "desc": "インプレスが運営する写真投稿サイト「GANREF」は、イベント「GANREF MEET 2026 Winter」を12月12日（土）に開催した。会場は東京・神保町のインプレスグループ イベントスペース。",
-   "date": "2026-12-15T03:31:52+00:00"
+   "title": "本日のお買い得商品 Adobe RGB 99%の液タブ最上位モデルが3割引",
+   "link": "https://dc.watch.impress.co.jp/docs/news/saleitem/2165022.html",
+   "desc": "Amazonのタイムセールで、XPPenの23.8型液晶ペンタブレット「Artist Pro 24（Gen 2）」が通常価格19万9,800円のところ、34%OFFの13万2,867円で販売中だ。",
+   "date": "2026-12-15T08:32:19+00:00"
+  },
+  {
+   "key": "capa",
+   "title": "フォクトレンダー「SEPTON 40mm F2 Aspherical」VMマウントが新登場！ 銘玉の名とコンセプトを受け継ぐコンパクトな標準レンズ",
+   "link": "https://getnavi.jp/capa/news/512587/",
+   "desc": "コシナは、フォクトレンダーの標準レンズ「SEPTON 40mm F2 Aspherical VM」を2027年1月に発売する。対応マウントはフルサイズVMマウント (ライカMマウント互換)。希望小売価格は99,000円 ...",
+   "date": "2026-12-15T08:15:47+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/1-47.html",
+   "desc": "DigitalCameraWorldに、ハッセルブラッドの小型センサーを採用した新型カメラに関する記事が掲載されています。",
+   "date": "2026-12-15T07:59:13+00:00"
   },
   {
    "key": "dcwatch",
-   "title": "キャンペーン：Burtonのスノーボードレンタル利用者向けに「Insta360 X6」「Insta360 Ace Pro 2」の無料モニターキャンペーン",
-   "link": "https://dc.watch.impress.co.jp/docs/news/campaign/2164832.html",
-   "desc": "Insta360 Japan株式会社は12月15日（火）、スノーボードブランドBurtonとの協業による「Burton Online Rental × Insta360 モニターキャンペーン」を開始した。対象期間は2026年12月～2027年2月末のレンタル予",
-   "date": "2026-12-15T03:13:36+00:00"
+   "title": "厚さ0.08mmのヒーターで着膨れしにくい電熱ベスト 背・腰・腹を個別に暖め 半固体モバイルバッテリー2個付き",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2164938.html",
+   "desc": "株式会社メイカーズは、電熱機構を内蔵したインナーベスト「HVACスリムヒーターベスト」を発売した。ベスト本体と半固体モバイルバッテリー2台のセットで、Amazonでの価格は2万7,370円。発売記念として、27%OFFの1万9,988円で販売している。メイカー",
+   "date": "2026-12-15T07:00:00+00:00"
   },
   {
    "key": "dcwatch",
-   "title": "熱田護氏撮影のF1カレンダー2027にAmazon限定版 特別付録のアクリルキーホルダー付き",
-   "link": "https://dc.watch.impress.co.jp/docs/news/dcm/2164818.html",
-   "desc": "",
-   "date": "2026-12-15T03:06:41+00:00"
+   "title": "動画編集ソフト「PowerDirector」に背景塗りつぶし機能が追加 縦横比の異なる素材の余白をぼかしや色で補完 AIストーリー生成機能も強化",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2164926.html",
+   "desc": "サイバーリンク株式会社は12月15日（火）、動画編集ソフト「PowerDirector」に「背景塗りつぶし」機能を追加し、あわせて「AIストーリー生成」機能を強化したと発表した。",
+   "date": "2026-12-15T06:30:00+00:00"
+  },
+  {
+   "key": "shasha",
+   "title": "120gの足取り。フォクトレンダー SEPTON 40mm F2 Aspherical VMと歩いた秋",
+   "link": "https://www.kitamura.jp/shasha/voigtlander/septon-40mm-f2-aspherical-vm-20261215/",
+   "desc": "はじめに 120g。数字だけ見ると頼りないが、ライカM11-Pに載せて歩き出すと、足取りまで軽くなるから不思議である。Voigtlander SEPTON 40mm F2 Aspherical VMを連れ出したのは、この […]",
+   "date": "2026-12-15T06:00:58+00:00"
   },
   {
    "key": "dcwatch",
-   "title": "「RICOH GR IV」シリーズの出荷価格が1月に値上げ 原材料価格や製造・物流コストの上昇により",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2164798.html",
-   "desc": "リコーイメージング株式会社は12月15日（火）、ハイエンドコンパクトデジタルカメラ「RICOH GR IV」シリーズの出荷価格を2027年1月6日（水）に改定すると発表した。",
-   "date": "2026-12-15T02:15:22+00:00"
+   "title": "フォクトレンダー「SEPTON 40mm F2」にVMマウント版 全長約23mmの総金属製パンケーキレンズ",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2164693.html",
+   "desc": "株式会社コシナは12月15日（火）、フォクトレンダーブランドの交換レンズ「SEPTON 40mm F2 Aspherical VM」を発表した。2027年1月に発売する。",
+   "date": "2026-12-15T06:00:27+00:00"
   },
   {
    "key": "dcwatch",
-   "title": "PGYTECHから「クラシカルデザイン」のカメラバッグ 背負いスタイルも可能な「トートバックパック」など",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2164279.html",
-   "desc": "株式会社セキドは、カメラバッグの新シリーズ「PGYTECH OneGo Wayfarer」を11月13日（金）に発売した。PGYTECHにしては珍しく、ヴィンテージ調のデザインを採用する。",
-   "date": "2026-12-15T01:54:15+00:00"
+   "title": "全国の高校写真部30名がニコン本社に集結 「TopEye 全国高校生写真サミット2027」参加10校が決定",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2164914.html",
+   "desc": "株式会社ニコンイメージングジャパンは、「TopEye 全国高校生写真サミット2027」の参加校を発表した。全国の高校写真部から選ばれた10校、各校3名の計30名が参加する。会期は2027年2月5日（金）から2月7日（日）までの3日間。会場は株式会社ニコン 本社",
+   "date": "2026-12-15T05:41:49+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "三重県での飛行にちなみ、ブルーインパルスがせんべいに 数量限定でオリジナルステッカーを封入",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2164901.html",
+   "desc": "三重県菰野町の銘菓「湯の花せんべい」に、航空自衛隊「ブルーインパルス」とのコラボ商品「ブルーインパルス×湯の花せんべい」が登場した。12月1日（火）から道の駅菰野などで、数量限定・期間限定で販売している。",
+   "date": "2026-12-15T05:15:00+00:00"
   },
   {
    "key": "capa",
@@ -64,62 +148,6 @@
    "link": "https://getnavi.jp/capa/news/512526/",
    "desc": "ワイドトレードは、Leofoto (レオフォト) のカーボン三脚「LM-406CL」を2026年12月4日に発売した。希望小売価格は211,200円 (税込)。 「LM-406CL」は、剛性が高く拡張性に優...",
    "date": "2026-12-15T01:15:19+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Fujifilm’s New Two-Lens GFX Eterna Kit Delivers Nearly $10,000 In Savings",
-   "link": "https://petapixel.com/2026/12/14/fujifilms-new-two-lens-gfx-eterna-kit-delivers-nearly-10000-in-savings/",
-   "desc": "Fujifilm has announced another new GFX Eterna 55 kit, this time opting to include much more in a single package rather than the pa",
-   "date": "2026-12-14T22:30:44+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Leica in 2026: Luxurious Cameras and Lenses Aplenty",
-   "link": "https://petapixel.com/2026/12/14/leica-in-2026-luxurious-cameras-and-lenses-aplenty/",
-   "desc": "It was a busy 2026 for Leica. Beyond the usual special edition releases, Leica also launched a diverse array of new gear, includin",
-   "date": "2026-12-14T21:30:10+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Adobe’s Record Revenue Is Overshadowed By Its Awkward AI Balancing Act",
-   "link": "https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/",
-   "desc": "Adobe has closed out its fiscal year 2026 with record revenue and operating cash flow. It's a familiar story, echoing what Adobe r",
-   "date": "2026-12-14T21:25:10+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "PixelMeter Now Includes Official Camera Manuals and Firmware History",
-   "link": "https://petapixel.com/2026/12/14/pixelmeter-now-includes-official-camera-manuals-and-firmware-history/",
-   "desc": "PixelMeter, the first and only review aggregator for cameras, lenses, smartphones, and more, has been updated with user manuals fo",
-   "date": "2026-12-14T20:38:10+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "ASMP Warns of ‘Slippery Slope’ After Congress Gives Trump Control of Copyright Office",
-   "link": "https://petapixel.com/2026/12/14/asmp-warns-of-slippery-slope-after-congress-gives-trump-control-of-copyright-office/",
-   "desc": "Congress has changed who controls the U.S. Copyright Office, marking a deeply concerning shift for photographers and other visual ",
-   "date": "2026-12-14T17:26:01+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Lomography Brings Its Swirly Petzval Look to PL-Mount Cinema Cameras",
-   "link": "https://petapixel.com/2026/12/14/lomography-brings-its-swirly-petzval-look-to-pl-mount-cinema-cameras/",
-   "desc": "Lomography is expanding its Joseph Petzval lens series into professional cinema production with the new Joseph Petzval 35 T1.7 Bok",
-   "date": "2026-12-14T17:00:32+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Photojournalist Breaks Down While Giving Evidence to the International Criminal Court",
-   "link": "https://petapixel.com/2026/12/14/photojournalist-breaks-down-while-giving-evidence-to-the-international-criminal-court/",
-   "desc": "A photojournalist who covered the drug war carried out by former president of the Philippines Rodrigo Duterte has given evidence a",
-   "date": "2026-12-14T16:55:49+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "This Maker Turns Vintage Cameras Into One-of-a-Kind Lamps",
-   "link": "https://petapixel.com/2026/12/14/this-maker-turns-vintage-cameras-into-one-of-a-kind-lamps/",
-   "desc": "Old cameras that can no longer take photographs are finding a new purpose as handmade table lamps through Afterlight, a creative p",
-   "date": "2026-12-14T16:00:33+00:00"
   },
   {
    "key": "capa",
@@ -220,13 +248,6 @@
    "date": "2026-12-11T09:13:14+00:00"
   },
   {
-   "key": "capa",
-   "title": "EVF内蔵M型ライカ「ライカM EV1」のレンズセット2種類が登場！ ズミクロンM 35mmと50mmがセットに",
-   "link": "https://getnavi.jp/capa/news/512317/",
-   "desc": "ライカカメラは、電子ビューファインダー (EVF) 内蔵のM型カメラ「ライカM EV1」に35mmレンズを組み合わせた「ライカM EV1 ＋ ライカ ズミクロンM f2/35 ASPH.セット」と、50mmレンズを組み合...",
-   "date": "2026-12-11T08:15:29+00:00"
-  },
-  {
    "key": "digicame",
    "title": "キヤノンが今後数ケ月以内に3機種の新型PowerShotを発表？（デジカメinfo）",
    "link": "https://digicame-info.com/2026/12/3powershot-1.html",
@@ -239,20 +260,6 @@
    "link": "https://www.kitamura.jp/shasha/omsystem/pen-3-20261211/",
    "desc": "はじめに OLYMPUSからOM SYSTEMとなって初めての、待望の新型PEN！このカメラの登場を待っていた方は多かったようで、予約受付開始後すぐに予想を上回る受注があったと聞きます。もはや、「みんな待っていたPEN」 […]",
    "date": "2026-12-11T07:00:56+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "今後ソニーのフルサイズセンサーは積層型が中心になる？（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/post-1975.html",
-   "desc": "E8M_8888に、ソニーの今後のセンサーの動向に関する情報が投稿されています。",
-   "date": "2026-12-10T08:52:06+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "ニコン「Z70」が予約開始直後に供給不足に [内容更新]（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/z70-5.html",
-   "desc": "ニコンダイレクトが、本日予約開始された「Z70」の供給不足を告知しています。",
-   "date": "2026-12-10T07:57:59+00:00"
   },
   {
    "key": "shasha",
@@ -274,13 +281,6 @@
    "link": "https://www.kitamura.jp/shasha/sigma/50-120mm-f2-8-dc-os-contemporary-20261209/",
    "desc": "はじめに 今回ご紹介するのは2026年10月に発売されたキヤノンRFマウント用の「Sigma 50-120mm F2.8 DC OS | Contemporary」。妥協のない光学性能を圧倒的な小型ボディに凝縮したAPS […]",
    "date": "2026-12-09T07:00:47+00:00"
-  },
-  {
-   "key": "shasha",
-   "title": "この冬のイルミネーション撮影にイチオシ！マルミ「BLACK MIST CROSS」フィルターとイルミネーション撮影のコツ",
-   "link": "https://www.kitamura.jp/shasha/marumi/filter-and-illumination-photos-20261208/",
-   "desc": "はじめに 今年も様々な場所でイルミネーションが華やかに輝く季節がやってきました。夜のスナップ撮影が楽しい季節です。イルミネーションスポットでは、普通に撮影しても十分に絵になるシチュエーションが多いのですが、より印象的な雰 […]",
-   "date": "2026-12-08T07:00:02+00:00"
   }
  ]
 }
