@@ -1,9 +1,70 @@
 {
- "updated": "2026-12-16T21:43:49+00:00",
- "failed": [
-  "digicame"
- ],
+ "updated": "2026-12-17T02:24:32+00:00",
+ "failed": [],
  "items": [
+  {
+   "key": "capa",
+   "title": "スリングとショルダー、2つのスタイルで使えるカメラバッグ「Shimoda Insider Sling」コンパクトながら充実の収納力",
+   "link": "https://getnavi.jp/capa/news/512682/",
+   "desc": "エツミは、Shimoda (シモダ) ブランドのショルダーバッグ「Insider Sling (インサイダースリング)」を2026年12月11日に発売した。カラーはブラック、カプチーノ、バーントレッドの3色。参考価格は1...",
+   "date": "2026-12-17T02:15:32+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "週刊アンケート：【結果発表】年末、カメラ機材の大掃除どうする？",
+   "link": "https://dc.watch.impress.co.jp/docs/enquete/2165521.html",
+   "desc": "",
+   "date": "2026-12-17T01:48:34+00:00"
+  },
+  {
+   "key": "capa",
+   "title": "名機のホールド感アップ！ シルエットにこだわった「ニコンF3シリーズ プレミアムグリップ」",
+   "link": "https://getnavi.jp/capa/news/item/512664/",
+   "desc": "ユーエヌは、「ニコンF3」シリーズ用のカメラグリップ「ニコンF3シリーズ プレミアムグリップ」を2026年12月18日に発売します。少量生産のため、ユーエヌ JRE MALL店のみでのWEB限定販売となります。価格は19...",
+   "date": "2026-12-17T01:15:46+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "“つけっぱなしOK”のPLフィルターがラインアップ拡充 H&Y「Ultimate Natural CPL」に72～82mmが追加",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2165079.html",
+   "desc": "H&Y Filters Japan（株式会社レイクプラッツ）は、円偏光フィルター「HD Ultimate Natural CPL」に72mm、77mm、82mmの3サイズを追加した。",
+   "date": "2026-12-17T01:13:42+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Which Tamron Zoom Lens Should You Buy This Holiday Season?",
+   "link": "https://petapixel.com/2026/12/16/which-tamron-zoom-lens-should-you-buy-this-holiday-season/",
+   "desc": "The holidays are a time when photographers begin thinking about where their photography will take them in the new year. It also br",
+   "date": "2026-12-16T22:39:02+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Shoten Kobo’s New Leica M to Fujifilm X and GFX Adapters Look Premium",
+   "link": "https://petapixel.com/2026/12/16/shoten-kobos-new-leica-m-to-fujifilm-x-and-gfx-adapters-look-premium/",
+   "desc": "Fujifilm photographers of all kinds have a new way to use Leica M-mount lenses thanks to Shoten Kobo Co., Ltd. [Read More]",
+   "date": "2026-12-16T22:20:22+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "NYT and Reuters File Lawsuit Against FAA Challenging Drone Restrictions on US-Mexico Border",
+   "link": "https://petapixel.com/2026/12/16/nyt-and-reuters-file-lawsuit-against-faa-challenging-drone-restrictions-on-us-mexico-border/",
+   "desc": "Five media organizations, including the New York Times, Reuters, El Paso Matters and the Border Chronicle, have filed a lawsuit ch",
+   "date": "2026-12-16T22:00:37+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "岡嶋和幸の「あとで買う」 2,057点目：かわいいペットとクリスマスの思い出づくり - デジカメ Watch",
+   "link": "https://dc.watch.impress.co.jp/docs/column/okajima/2165454.html",
+   "desc": "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお",
+   "date": "2026-12-16T22:00:00+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "15周年を迎える「KYOTOGRAPHIE 京都国際写真祭」 今年は4月17日（土）〜5月16日（日）に開催",
+   "link": "https://dc.watch.impress.co.jp/docs/news/exhibition/2165449.html",
+   "desc": "「KYOTOGRAPHIE 京都国際写真祭」は2027年で15周年を迎える。昨年は前年比29.4％増の38万5093名の来場者を記録。今年は40万人突破を目指す。",
+   "date": "2026-12-16T22:00:00+00:00"
+  },
   {
    "key": "petapixel",
    "title": "Modular Power Bank Lets You Choose Between Power and Portability",
@@ -40,25 +101,11 @@
    "date": "2026-12-16T16:57:19+00:00"
   },
   {
-   "key": "petapixel",
-   "title": "Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop",
-   "link": "https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/",
-   "desc": "In response to growing demands from photographers and organizations, Adobe has introduced a new setting in Lightroom and Photoshop",
-   "date": "2026-12-16T15:08:09+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Sony a7 IV Has a Security Flaw That Could Allow Camera Authentication Keys to Be Stolen",
-   "link": "https://petapixel.com/2026/12/16/sony-a7-iv-has-a-security-flaw-that-could-allow-camera-authentication-keys-to-be-stolen/",
-   "desc": "A security researcher has discovered a vulnerability in the Sony a7 IV that allows its C2PA authentication keys to be extracted in",
-   "date": "2026-12-16T14:54:03+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Michigan Sues Meta Over Profits From Scam Ads on Facebook and Instagram",
-   "link": "https://petapixel.com/2026/12/16/michigan-sues-meta-over-profits-from-scam-ads-on-facebook-and-instagram/",
-   "desc": "Michigan has sued Meta, accusing the company of knowingly profiting from scam ads on Facebook and Instagram, while misleading user",
-   "date": "2026-12-16T13:36:34+00:00"
+   "key": "digicame",
+   "title": "キヤノンがFCCに未発表カメラ（EOS R9？）を登録（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/fcceos-r9.html",
+   "desc": "Canon Rumorsで、キヤノンの未発表カメラの登録情報が紹介されています。",
+   "date": "2026-12-16T14:10:05+00:00"
   },
   {
    "key": "capa",
@@ -117,32 +164,11 @@
    "date": "2026-12-16T06:29:54+00:00"
   },
   {
-   "key": "dcwatch",
-   "title": "繰り出し量増加でより被写体に近づける…ライカM→富士フイルムX用マウントアダプターにII型",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2165325.html",
-   "desc": "株式会社焦点工房は12月16日（水）、SHOTENブランドのヘリコイド付きマウントアダプター「LM-FX M II」を発売した。希望小売価格は3万6,000円。カラーはブラックとシルバーの2色。",
-   "date": "2026-12-16T06:15:00+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "動画編集に適した「NVIDIA Studio認定PC」がGALLERIAから RTX 5060 Ti〜RTX 5080搭載の3モデル Studio Driverを標準搭載",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2165306.html",
-   "desc": "株式会社サードウェーブは、PCブランド「GALLERIA」から「NVIDIA Studio認定PC」3モデルを12月15日（火）に発売した。価格は48万9,980円から。全国の「ドスパラ」各店舗および「ドスパラ」通販サイトで取り扱う。",
-   "date": "2026-12-16T05:57:38+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "フィルム一眼カメラ「ニコンF3」専用の後付けグリップ ボディのシルエットを大事にしたデザイン ホールド感の向上に",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2165278.html",
-   "desc": "株式会社ユーエヌは、カメラグリップ「ニコン F3 シリーズ プレミアムグリップ」（UNX-9139）を12月18日（金）に発売する。推定価格は1万9,800円前後。販売はJR東日本が運営する「JRE MALL」のみとなる。",
-   "date": "2026-12-16T05:28:30+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "最大10Gbps、スケルトンデザインのUSB-Cハブ 基板やチップが視認可能 データ用に4ポートを装備",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2165268.html",
-   "desc": "ソースネクストは、上面を透明にした「5ポートUSB-Cハブ」を直販サイトで発売した。価格は4,980円。発売記念として、12月29日（火）までは3,980円で販売する。",
-   "date": "2026-12-16T05:00:00+00:00"
+   "key": "digicame",
+   "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/post-1976.html",
+   "desc": "SonyAlphaRumorsに、ソニーが間もなく新しい積層型センサーを発表するという情報が掲載されています。",
+   "date": "2026-12-16T03:16:55+00:00"
   },
   {
    "key": "capa",
@@ -152,11 +178,25 @@
    "date": "2026-12-16T02:15:26+00:00"
   },
   {
+   "key": "digicame",
+   "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
+   "desc": "リコーが、GR IVシリーズの価格改定（値上げ）をアナウンスしています。",
+   "date": "2026-12-15T09:25:24+00:00"
+  },
+  {
    "key": "capa",
    "title": "フォクトレンダー「SEPTON 40mm F2 Aspherical」VMマウントが新登場！ 銘玉の名とコンセプトを受け継ぐコンパクトな標準レンズ",
    "link": "https://getnavi.jp/capa/news/512587/",
    "desc": "コシナは、フォクトレンダーの標準レンズ「SEPTON 40mm F2 Aspherical VM」を2027年1月に発売する。対応マウントはフルサイズVMマウント (ライカMマウント互換)。希望小売価格は99,000円 ...",
    "date": "2026-12-15T08:15:47+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/1-47.html",
+   "desc": "DigitalCameraWorldに、ハッセルブラッドの小型センサーを採用した新型カメラに関する記事が掲載されています。",
+   "date": "2026-12-15T07:59:13+00:00"
   },
   {
    "key": "shasha",
@@ -173,11 +213,11 @@
    "date": "2026-12-15T01:15:19+00:00"
   },
   {
-   "key": "capa",
-   "title": "レバーロックで伸縮がスムーズに！ Leofotoのカーボン三脚「LMR-364C」写真と動画に対応",
-   "link": "https://getnavi.jp/capa/news/512478/",
-   "desc": "ワイドトレードは、Leofoto (レオフォト) のカーボン三脚「LMR-364C」を2026年12月4日に発売した。希望小売価格は138,600円 (税込)。 「LMR-364C」は、剛性が高く拡張性に優...",
-   "date": "2026-12-14T08:45:54+00:00"
+   "key": "digicame",
+   "title": "DPReviewプロダクト･オブ･ザ・イヤー2026は「シグマ50-120mm F2.8 DC OS」が受賞（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/dpreview202650-120mm-f28-dc-os.html",
+   "desc": "DPReviewで、同誌の2026年プロダクトオブ・ザ・イヤーが発表されています。",
+   "date": "2026-12-14T08:26:34+00:00"
   },
   {
    "key": "shasha",
@@ -187,11 +227,11 @@
    "date": "2026-12-14T07:00:32+00:00"
   },
   {
-   "key": "capa",
-   "title": "カメラバッグや撮影アイテムがお買い得！ VANGUARD公式サイトと楽天市場でクリスマスセール",
-   "link": "https://getnavi.jp/capa/news/512406/",
-   "desc": "ガードフォースジャパンは、VANGUARD (バンガード) の対象製品を最大80％OFFで販売する「クリスマスセール」と、税込3,000円・5,000円・10,000円・20,000円の均一価格で販売する「クリスマス均一...",
-   "date": "2026-12-14T02:15:26+00:00"
+   "key": "digicame",
+   "title": "PetaPixelが選んだ2026年のベスト&ワーストのカメラとレンズ（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/2026-10.html",
+   "desc": "PetaPixelに、レビュアーのジョーダン氏とクリス氏が選ぶ2026年のベスト&ワーストのカメラのレンズのリストが掲載されています。",
+   "date": "2026-12-13T10:09:53+00:00"
   },
   {
    "key": "shasha",
@@ -199,6 +239,20 @@
    "link": "https://www.kitamura.jp/shasha/ricoh/gr-series-20261213/",
    "desc": "はじめに リコー GR IVを手に、銀座を二時間ほど歩いてスナップを撮った。まだ半袖の姿もあるのに光は冬に近い。影が傾き、街の表情が豊かになっていて、いつもよりシャッターを多く切った。足が痛む。慣れない靴を履いてきたから […]",
    "date": "2026-12-13T01:00:06+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "富士フイルム「X-T6」はAFは大きく進化したが画質はX-T5とほぼ同じ（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/x-t6-15.html",
+   "desc": "CAMERALABSに、富士フイルムの新世代機「X-T6」のレビューが掲載されています。",
+   "date": "2026-12-12T16:19:33+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "ライカが認証機関に未発表カメラ（M12？）を登録、発表は2027年2月？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/m12-5.html",
+   "desc": "相机Betaに、ライカの未発表カメラの登録情報が掲載されています。",
+   "date": "2026-12-12T08:00:50+00:00"
   },
   {
    "key": "shasha",
