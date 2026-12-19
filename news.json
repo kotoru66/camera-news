@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-19T18:25:27+00:00",
- "failed": [
-  "digicame"
- ],
+ "updated": "2026-12-19T22:07:51+00:00",
+ "failed": [],
  "items": [
+  {
+   "key": "dcwatch",
+   "title": "岡嶋和幸の「あとで買う」 2,060点目：ディフューズ＆バウンス対応のソフトボックス - デジカメ Watch",
+   "link": "https://dc.watch.impress.co.jp/docs/column/okajima/2166328.html",
+   "desc": "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお",
+   "date": "2026-12-19T22:00:00+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "赤城耕一の「アカギカメラ」 第155回：“ヘリテージ”を超えた本質的なカメラの魅力。撮って良し、いじくり回して良しの「OM SYSTEM PEN」",
+   "link": "https://dc.watch.impress.co.jp/docs/column/akagi/2166223.html",
+   "desc": "個人的に楽しみにしていたカメラがついにウチにやってまいりました。自分へのクリスマスプレゼントですね。",
+   "date": "2026-12-19T22:00:00+00:00"
+  },
   {
    "key": "petapixel",
    "title": "We Retested the Fujifilm X-T6 Autofocus Performance with Boost Mode On and Off",
@@ -45,6 +57,13 @@
    "link": "https://dc.watch.impress.co.jp/docs/reader/memory/2166167.html",
    "desc": "",
    "date": "2026-12-19T03:00:00+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/1100-1.html",
+   "desc": "SonyAlphaRumorsのYouTubeチャンネルで、ニコンの新製品発表に関する信憑性の非常に高い情報が発信されています。",
+   "date": "2026-12-19T02:33:01+00:00"
   },
   {
    "key": "capa",
@@ -110,6 +129,13 @@
    "date": "2026-12-18T19:00:59+00:00"
   },
   {
+   "key": "digicame",
+   "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/7siv-2.html",
+   "desc": "SonyAlphaRumorsに、ソニー「α7SIV」のスペックに関する信憑性の高い情報が掲載されています。",
+   "date": "2026-12-18T15:56:19+00:00"
+  },
+  {
    "key": "dcwatch",
    "title": "阪急博多で「第8回クラシックカメラ博」 ニコンSP復刻モデルなど約2,000点が展示販売",
    "link": "https://dc.watch.impress.co.jp/docs/news/event/2166070.html",
@@ -124,11 +150,25 @@
    "date": "2026-12-18T08:46:37+00:00"
   },
   {
+   "key": "digicame",
+   "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/aps-c-49.html",
+   "desc": "SonyAlphaRumorsに、ソニーの新型カメラに関する噂の続報が掲載されています。",
+   "date": "2026-12-18T08:41:39+00:00"
+  },
+  {
    "key": "dcwatch",
    "title": "本日のお買い得商品 PGYTECH「OneGo Lite Backpack 22L」に割引クーポン",
    "link": "https://dc.watch.impress.co.jp/docs/news/saleitem/2165963.html",
    "desc": "Amazonで、PGYTECHのバックパック「OneGo Lite Backpack 22L」の5%OFFクーポンが配布されている。12月18日（金）現在、クーポンの適用により、参考価格1万8,700円のところ、1万7,765円で購入可能だ。",
    "date": "2026-12-18T08:00:00+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "富士フイルムが「GFX180」を2027年前半に発表？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/gfx1802027.html",
+   "desc": "Fuji Rumorsに、富士フイルムGFXシリーズの高画素機「GFX180」に関する噂が掲載されています。",
+   "date": "2026-12-18T07:35:17+00:00"
   },
   {
    "key": "shasha",
@@ -143,20 +183,6 @@
    "link": "https://dc.watch.impress.co.jp/docs/news/2166077.html",
    "desc": "ソースネクスト株式会社は12月18日（金）、Windows向けの動画編集ソフト「いきなり動画監督」（ダウンロード版）を発売した。価格は3,980円。",
    "date": "2026-12-18T06:28:55+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "ネット接続なしでAIが字幕・ナレーションを作成 買い切り型の編集ソフト「MAGIX Photostory Deluxe 2027」",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2166055.html",
-   "desc": "ソースネクスト株式会社は12月17日（木）、フォトムービー作成ソフト「MAGIX Photostory Deluxe 2027」を発売した。ダウンロード版で提供される買い切り型のWindows用ソフト。価格は6,600円（ダウンロード版）。",
-   "date": "2026-12-18T06:16:14+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "開聞岳を望みながら線路を歩く…JR最南端の駅を目指すツアー 指宿枕崎線でレールウォーク 線路を走るアルミカート乗車も",
-   "link": "https://dc.watch.impress.co.jp/docs/news/event/2166031.html",
-   "desc": "九州旅客鉄道（JR九州）は、指宿枕崎線の線路上を歩くツアー「指宿枕崎線レールウォーク」を2027年1月15日（金）に開催する。12月18日（金）より予約を受け付けている。",
-   "date": "2026-12-18T05:42:19+00:00"
   },
   {
    "key": "capa",
@@ -180,6 +206,13 @@
    "date": "2026-12-18T00:15:12+00:00"
   },
   {
+   "key": "digicame",
+   "title": "富士フイルム「X-T6」のAF評価がレビュー担当者によって大きく異なる原因を解明（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/x-t6af-1.html",
+   "desc": "DPReviewが富士フイルム「X-T6」のAFの詳細な再テストを行ってAFに関するレビューをアップデートしています。",
+   "date": "2026-12-17T09:33:07+00:00"
+  },
+  {
    "key": "capa",
    "title": "アウトドア撮影を快適にするタフなバックパック「Shimoda Action X v3」容量を増やせるロールトップ構造",
    "link": "https://getnavi.jp/capa/news/512730/",
@@ -201,11 +234,32 @@
    "date": "2026-12-17T02:15:32+00:00"
   },
   {
+   "key": "digicame",
+   "title": "キヤノンがFCCに未発表カメラ（EOS R9？）を登録（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/fcceos-r9.html",
+   "desc": "Canon Rumorsで、キヤノンの未発表カメラの登録情報が紹介されています。",
+   "date": "2026-12-16T14:10:05+00:00"
+  },
+  {
    "key": "shasha",
    "title": "パナソニック LUMIX S 20mm F2.5レビュー｜軽量フルサイズで街を歩く。日常の記録に最適なレンズ",
    "link": "https://www.kitamura.jp/shasha/panasonic/lumix-s-20mm-f2-5-20261216/",
    "desc": "はじめに 手のひらにすっぽりと収まる小さなレンズを1本、いつものボディに装着して街へ出る。 それだけで、見慣れた散歩道がいつもとちょっと違って見えてくるから不思議です。 今回ご紹介するのは、パナソニック LUMIX Sレ […]",
    "date": "2026-12-16T07:00:18+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/post-1976.html",
+   "desc": "SonyAlphaRumorsに、ソニーが間もなく新しい積層型センサーを発表するという情報が掲載されています。",
+   "date": "2026-12-16T03:16:55+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
+   "desc": "リコーが、GR IVシリーズの価格改定（値上げ）をアナウンスしています。",
+   "date": "2026-12-15T09:25:24+00:00"
   },
   {
    "key": "shasha",
