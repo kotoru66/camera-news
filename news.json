@@ -1,9 +1,49 @@
 {
- "updated": "2026-12-26T09:57:27+00:00",
- "failed": [
-  "digicame"
- ],
+ "updated": "2026-12-26T16:24:08+00:00",
+ "failed": [],
  "items": [
+  {
+   "key": "petapixel",
+   "title": "Asus ProArt PX13 GoPro Edition Review: You Don’t Need a GoPro to Want This 2-in-1 Laptop",
+   "link": "https://petapixel.com/2026/12/26/asus-proart-px13-gopro-edition-review-you-dont-need-a-gopro-to-want-this-2-in-1-laptop/",
+   "desc": "Years ago, an Asus x GoPro collaboration might’ve felt like the latter carrying the former, but it’s much the opposite in this cas",
+   "date": "2026-12-26T15:00:30+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Photographer Captures the Tensions and Contradictions of Human Relationships",
+   "link": "https://petapixel.com/2026/12/26/photographer-captures-the-tensions-and-contradictions-of-human-relationships/",
+   "desc": "A photographer’s images capture the complexities of human relationships, examining the tension between our desire for closeness an",
+   "date": "2026-12-26T14:00:34+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Photography Deals Are the Gift That Keeps Giving",
+   "link": "https://petapixel.com/2026/12/26/photography-deals-are-the-gift-that-keeps-giving/",
+   "desc": "Christmas may be over, but if you have holiday money left—or didn't quite get the camera gear you were hoping for—B&H has plenty o",
+   "date": "2026-12-26T13:30:40+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "How a 19th-Century Farmer Photographed the First-Ever Snowflake",
+   "link": "https://petapixel.com/2026/12/26/how-a-19th-century-farmer-photographed-the-first-ever-snowflake/",
+   "desc": "Photography has unlocked so many of life's secrets, and the pioneering spirit of its early practitioners is perhaps best exemplifi",
+   "date": "2026-12-26T12:00:18+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "ヨドバシの12月上期のランキングで「α7V」「α7CII」がワンツー、「PEN」はランク外に（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/127v7ciipen.html",
+   "desc": "CAPA CAMERA WEBに、ヨドバシカメラの12月上期のレンズ交換式カメラの売上トップ10が掲載されています。",
+   "date": "2026-12-26T10:47:11+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "パナソニック「LUMIX S1H」がディスコンに（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/lumix-s1h-1.html",
+   "desc": "独立写真家協会が、パナソニックLUMIX S1Hの生産終了に関する情報を投稿しています。",
+   "date": "2026-12-26T09:53:49+00:00"
+  },
   {
    "key": "capa",
    "title": "一眼カメラ売れ筋トップ10！ キヤノンがトップ10の半数を占める【ヨドバシカメラ売れ筋ランキング】",
@@ -89,6 +129,13 @@
    "date": "2026-12-25T12:00:25+00:00"
   },
   {
+   "key": "digicame",
+   "title": "登場が噂されているニコンの新製品リスト（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/post-1980.html",
+   "desc": "Nikon Rumorsに、ニコンから登場が噂されている新製品の最新のリストが掲載されています。",
+   "date": "2026-12-25T08:45:54+00:00"
+  },
+  {
    "key": "dcwatch",
    "title": "キヤノン「EOS学園」がオンデマンドで受講可能に 飛行機、鉄道、野鳥など6講座 購入後60日間は何度でも視聴",
    "link": "https://dc.watch.impress.co.jp/docs/news/2168186.html",
@@ -152,32 +199,11 @@
    "date": "2026-12-24T23:00:45+00:00"
   },
   {
-   "key": "petapixel",
-   "title": "Panasonic Lumix in 2026: What a Weird Mix of New Cameras",
-   "link": "https://petapixel.com/2026/12/24/panasonic-lumix-in-2026-what-a-weird-mix-of-new-cameras/",
-   "desc": "Panasonic Lumix celebrated its 25th anniversary this year by releasing some pretty interesting products, though it's not obvious t",
-   "date": "2026-12-24T21:00:02+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Director Says HBO’s ‘Harry Potter’ Has ‘Not One Iota’ of Generative AI",
-   "link": "https://petapixel.com/2026/12/24/director-says-hbos-harry-potter-has-not-one-iota-of-generative-ai/",
-   "desc": "HBO's long-awaited Harry Potter series debuts with a two-episode premiere tomorrow, Christmas Day, and the team behind it says no ",
-   "date": "2026-12-24T20:00:42+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Learn Wildlife Filmmaking From BBC, Netflix, and Nat Geo Veterans",
-   "link": "https://petapixel.com/2026/12/24/learn-wildlife-filmmaking-from-bbc-netflix-and-nat-geo-veterans/",
-   "desc": "A new wildlife filmmaking education series launches in January 2027, giving aspiring filmmakers a chance to learn from experienced",
-   "date": "2026-12-24T19:00:58+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "PGYTECH’s $400 Roller Air Camera Case 21 Rolls Into the Carry-On Camera Case Market",
-   "link": "https://petapixel.com/2026/12/24/pgytechs-400-roller-air-camera-case-21-rolls-into-the-carry-on-camera-case-market/",
-   "desc": "PGYTECH is entering the hard-shell rolling camera case market with the Roller Air Camera Case 21, a 29-liter carry-on built to pro",
-   "date": "2026-12-24T17:00:18+00:00"
+   "key": "digicame",
+   "title": "ソニーが2027年に発表する新製品は？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/7ciii7crii2027.html",
+   "desc": "SonyAlphaRumorsのYouTubeチャンネルで、これまでの噂から2027年に登場するソニーの新製品を予想する動画が公開されています。",
+   "date": "2026-12-24T10:27:22+00:00"
   },
   {
    "key": "capa",
@@ -194,6 +220,13 @@
    "date": "2026-12-24T07:00:35+00:00"
   },
   {
+   "key": "digicame",
+   "title": "パナソニック、富士フイルム、キヤノンが認証機関に未発表カメラを登録（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/post-1979.html",
+   "desc": "E8M_8888が、パナソニック、富士フイルム、キヤノンの未発表カメラの登録に関する情報を投稿しています。",
+   "date": "2026-12-24T05:04:54+00:00"
+  },
+  {
    "key": "capa",
    "title": "GRで撮影した135人の作品とコメントを収めた「RICOH GR」30周年記念写真集『GR SNAPS 30th Anniversary Special Edition』発売",
    "link": "https://getnavi.jp/capa/news/513181/",
@@ -206,6 +239,27 @@
    "link": "https://www.kitamura.jp/shasha/omsystem/photo-exhibition-125-20261223/",
    "desc": "写真展「野 鳥 探 景 ～心に残る一瞬を求めて～」 2027年1月13日（水）から1月26日（火）まで、カメラのキタムラ市川・北国分店にて、自然写真家・高橋忠照さんの写真展「野 鳥 探 景 ～心に残る一瞬を求めて～」が開 […]",
    "date": "2026-12-23T07:00:42+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "ニコンがクラシックデザインの非常に小さいフルサイズカメラを発表？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/post-1978.html",
+   "desc": "Nikon Rumorsに、ニコンが次に発表する新しいZマウントカメラに関する信憑性の高い噂が掲載されています。",
+   "date": "2026-12-23T04:56:10+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/20273.html",
+   "desc": "SonyAlphaRumorsに、ソニーの1月と2月の新製品発表に関する信憑性の高い情報が掲載されています。",
+   "date": "2026-12-23T04:12:14+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "ソニーがタムロンに対する買収提案を撤回（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/post-1977.html",
+   "desc": "朝日新聞に、ソニーが7月に提示したタムロンへの買収提案を撤回したというニュースが掲載されています。",
+   "date": "2026-12-22T12:47:25+00:00"
   },
   {
    "key": "shasha",
