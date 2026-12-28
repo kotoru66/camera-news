@@ -1,7 +1,100 @@
 {
- "updated": "2026-12-28T06:29:59+00:00",
- "failed": [],
+ "updated": "2026-12-28T17:48:15+00:00",
+ "failed": [
+  "digicame"
+ ],
  "items": [
+  {
+   "key": "petapixel",
+   "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound From a Vinyl Record",
+   "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+   "desc": "Even in the digital age, vinyl records remain a popular, analog way to enjoy music. Listeners value their tactility and warm sound",
+   "date": "2026-12-28T17:38:37+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Kim Jong Un Poses With Over 5,000 Soldiers in Potentially Record-Breaking Group Photo",
+   "link": "https://petapixel.com/2026/12/28/kim-jong-un-poses-with-over-5000-soldiers-in-potentially-record-breaking-group-photo/",
+   "desc": "North Korea, no stranger to using photography as part of its broader propaganda efforts, recently published what could be the worl",
+   "date": "2026-12-28T16:36:10+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "How ‘Werewulf’ Got its Unique, Bone-Chilling Look and Feel",
+   "link": "https://petapixel.com/2026/12/28/how-werewulf-got-its-unique-bone-chilling-look-and-feel/",
+   "desc": "Award-winning filmmaker Robert Eggers' new historical horror film, \"Werewulf,\" just hit theaters on Christmas with a striking, nea",
+   "date": "2026-12-28T16:00:35+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "You Can Build This Open-Source Film Processor at Home",
+   "link": "https://petapixel.com/2026/12/28/you-can-build-this-open-source-film-processor-at-home/",
+   "desc": "PanterLA 1.1 is an open-source rotary film processor designed to make temperature-controlled home development more affordable usin",
+   "date": "2026-12-28T15:25:55+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Photographer Captures Heart-Stopping Moment Leopard Leaps Over Crocodile to Escape its Jaws",
+   "link": "https://petapixel.com/2026/12/28/photographer-captures-heart-stopping-moment-leopard-leaps-over-crocodile-to-escape-its-jaws/",
+   "desc": "A photographer captured the astonishing moment a leopard leaped over a crocodile to escape its jaws. [Read More]",
+   "date": "2026-12-28T14:00:40+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Photojournalists Reflect on the Most Powerful Images They Took in 2026",
+   "link": "https://petapixel.com/2026/12/28/photojournalists-reflect-on-the-most-powerful-images-they-took-in-2026/",
+   "desc": "The year 2026 is almost in the books, and as is customary, people and organizations are looking back at what went down during the ",
+   "date": "2026-12-28T12:25:20+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Younger People Are Increasingly Rejecting AI-Generated Content",
+   "link": "https://petapixel.com/2026/12/28/younger-people-are-increasingly-rejecting-ai-generated-content/",
+   "desc": "Good news for humans: a growing number of consumers are rejecting AI-generated content, with younger audiences emerging as some of",
+   "date": "2026-12-28T11:27:01+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "戦国武将の藍染めに由来する「褐色」のカメラストラップ",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2168649.html",
+   "desc": "3i株式会社は、蔵CURAブランドのカメラストラップ「シルクロープストラップ“SHIMEKIRI” 褐色-Kachiiro-」を12月25日（金）に発売した。直販サイトにて数量限定で取り扱う。直販価格は2万7,225円。",
+   "date": "2026-12-28T09:30:00+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "中一光学、中判用大口径MFレンズ「SPEEDMASTER 45mm F1.4」",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2168651.html",
+   "desc": "株式会社焦点工房は12月28日（月）、中一光学の単焦点レンズ「SPEEDMASTER 45mm F1.4」を発売した。希望小売価格は15万4,000円。",
+   "date": "2026-12-28T09:05:42+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "銀座十字屋、オーストラリア発の撮影用品ブランド「Sakk Gear」の国内代理店に カメラを載せて安定させる「カメラサドル」など",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2168620.html",
+   "desc": "株式会社銀座十字屋ディリゲント事業部は、オーストラリア発の撮影用品ブランド「Sakk Gear（サックギア）」の国内代理店業務を12月25日（金）に開始したと発表した。",
+   "date": "2026-12-28T08:21:20+00:00"
+  },
+  {
+   "key": "capa",
+   "title": "コンデジ売れ筋トップ10！ 富士フイルム「X half」が久々にランクイン【ヨドバシカメラ売れ筋ランキング】",
+   "link": "https://getnavi.jp/capa/news/513371/",
+   "desc": "ヨドバシカメラ売れ筋ベストテン「コンパクトデジタルカメラ」2026年12月上期ランキング ショッピングサイト「ヨドバシ・ドット・コム」と全国24店舗のヨドバシカメラでの売上を集計した12月上期の「コンパクトデジタルカメラ...",
+   "date": "2026-12-28T08:15:07+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "本日のお買い得商品 メリノウールを使った登山用ソックスが10%OFF",
+   "link": "https://dc.watch.impress.co.jp/docs/news/saleitem/2168600.html",
+   "desc": "ナイガイの登山用ソックス「MOUNTAINEERING SOCKS」が、Amazonで10%OFFの1,287円になっている。",
+   "date": "2026-12-28T08:00:00+00:00"
+  },
+  {
+   "key": "shasha",
+   "title": "プロカメラマンが紹介するジャンル別『冬の撮り方11選』",
+   "link": "https://www.kitamura.jp/shasha/article/how-to-shoot-in-winter-20261228/",
+   "desc": "はじめに 冷え込む日が増え、本格的な冬がやってきましたね。今回は冬に楽しめる撮影アイデアとして、10人の写真家の記事をまとめました。華やかなイルミネーションや雪、室内、冬の日差しを活かした表現など、身近な場所で実践できる […]",
+   "date": "2026-12-28T07:00:17+00:00"
+  },
   {
    "key": "dcwatch",
    "title": "富士スピードウェイにF1マシンや旧車、D1車両が集結 「モーターファンフェスタ 2027」開催",
@@ -15,13 +108,6 @@
    "link": "https://dc.watch.impress.co.jp/docs/news/event/2168554.html",
    "desc": "「新宿 北村写真機店」で、「2027年 初売り・福袋・新春イベント」が2027年1月2日（土）より開催される。",
    "date": "2026-12-28T05:44:48+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
-   "desc": "L-rumorsのYouTubeサイトで、パナソニックLUMIX S9IIとその他の新製品に関する噂が公開されています。",
-   "date": "2026-12-28T04:50:39+00:00"
   },
   {
    "key": "dcwatch",
@@ -38,39 +124,11 @@
    "date": "2026-12-28T03:00:00+00:00"
   },
   {
-   "key": "dcwatch",
-   "title": "ダイハツ「タント」「タフト」のコンセプトカーが東京オートサロンに",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2167867.html",
-   "desc": "ダイハツ工業株式会社は、2027年1月15日（金）～1月17日（日）に幕張メッセで開催される「東京オートサロン2027」に、軽トールワゴン「タント」のコンセプトカーなどを出展する。",
-   "date": "2026-12-28T02:30:00+00:00"
-  },
-  {
    "key": "capa",
    "title": "ビリンガム定番“ハドレー”の伝統を受け継ぐ美フォルム・メッセンジャーバッグ「ICON」",
    "link": "https://getnavi.jp/capa/news/513229/",
    "desc": "オリエンタルホビーは、Billingham (ビリンガム) のメッセンジャーバッグ「ICON (アイコン)」を2026年12月8日に発売しました。全4色展開で、価格は63,360円 (税込)。 「ICON」...",
    "date": "2026-12-28T02:15:43+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "国宝・五重塔と数万個の竹あかりが魅せる「東寺月回廊」 人気を博した京都のライトアップイベントが再び",
-   "link": "https://dc.watch.impress.co.jp/docs/news/event/2168442.html",
-   "desc": "東海旅客鉄道株式会社（JR東海）は、京都市南区の東寺において、冬の特別ライトアップイベント「東寺月回廊」を2027年2月3日（水）から3月14日（日）まで開催する。",
-   "date": "2026-12-28T02:15:00+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "「Coleman」のカメラ用ショルダーバッグにXLサイズ 保温・保冷が可能なペットボトルポケットを装備",
-   "link": "https://dc.watch.impress.co.jp/docs/news/2167758.html",
-   "desc": "株式会社エツミは、アウトドアブランド「Coleman」のショルダーカメラバッグにXLサイズを追加し、12月25日（金）に発売した。",
-   "date": "2026-12-28T01:58:45+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "交換レンズレビュー：順光と逆光で描写が変わる2万円以下の超広角パンケーキ Sigma FP2に似合う小型レンズその2——7Artisans 18mm F5.6",
-   "link": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168408.html",
-   "desc": "小さなボディが特徴の「Sigma FP2」（以下FP2）なら、ぜひ試してみたいのがパンケーキレンズ。薄型で軽量なのでFP2にマッチすること請け合いだ。",
-   "date": "2026-12-28T00:00:00+00:00"
   },
   {
    "key": "petapixel",
@@ -80,67 +138,11 @@
    "date": "2026-12-27T18:00:13+00:00"
   },
   {
-   "key": "petapixel",
-   "title": "Photographer Loses Lawsuit Against Amazon Over Sellers Using His Images Without Permission",
-   "link": "https://petapixel.com/2026/12/27/photographer-loses-lawsuit-against-amazon-over-sellers-using-his-photos-without-permission/",
-   "desc": "A photographer has lost his copyright lawsuit against Amazon over his images allegedly being used by sellers without his consent. ",
-   "date": "2026-12-27T16:47:31+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "AP’s Climate Coverage Exemplifies the Age of Multimedia Storytelling",
-   "link": "https://petapixel.com/2026/12/27/aps-climate-coverage-exemplifies-the-age-of-multimedia-storytelling/",
-   "desc": "The Associated Press multimedia climate report from Miami, posted December 18, included video and 17 photos. Photojournalist Alie ",
-   "date": "2026-12-27T16:00:03+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "This Custom, Limited Edition Rehoused Leica Lens Looks Amazing",
-   "link": "https://petapixel.com/2026/12/27/this-custom-limited-edition-rehoused-leica-lens-looks-amazing/",
-   "desc": "ATUMI Design and Japan Camera Hunter (JCH) have teamed up on a limited-edition titanium version of Leica's Summicron-M 35mm f/2 AS",
-   "date": "2026-12-27T15:30:23+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "The Pope Uses Christmas Day Address to Warn of Dangers Posed by AI",
-   "link": "https://petapixel.com/2026/12/27/the-pope-uses-christmas-day-address-to-warn-of-dangers-posed-by-ai/",
-   "desc": "Pope Leo has renewed his warnings about the risks posed by artificial intelligence during his traditional Christmas Day address at",
-   "date": "2026-12-27T14:50:29+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Photographer Henry Diltz Reveals How The Doors Snuck Into a Hotel to Shoot Iconic Album Cover",
-   "link": "https://petapixel.com/2026/12/27/photographer-henry-diltz-reveals-how-the-doors-snuck-into-a-hotel-to-shoot-iconic-album-cover/",
-   "desc": "Legendary photographer Henry Diltz has revealed how he captured the iconic cover image for The Doors’ 1970 album Morrison Hotel in",
-   "date": "2026-12-27T14:00:27+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Netflix Cuts Widely Ridiculed AI Scene From New David Fincher Film",
-   "link": "https://petapixel.com/2026/12/27/netflix-cuts-widely-ridiculed-ai-scene-from-new-david-fincher-film/",
-   "desc": "Netflix has quietly removed a widely criticized AI-generated scene from David Fincher's new movie The Further Mis-Adventures of Cl",
-   "date": "2026-12-27T13:31:01+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Apollo 8 Captured a Photo of a Nuclear Bomb Exploding on Earth That Nobody Knew About",
-   "link": "https://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/",
-   "desc": "Apollo 8 is perhaps most famous for returning with Bill Anders' iconic Earthrise photo. Yet it turns out the mission may have retu",
-   "date": "2026-12-27T12:57:19+00:00"
-  },
-  {
    "key": "capa",
    "title": "レンズ売れ筋トップ10！ ニコンの5倍標準ズームが5か月ぶりにトップ3入り【ヨドバシカメラ売れ筋ランキング】",
    "link": "https://getnavi.jp/capa/news/513366/",
    "desc": "ヨドバシカメラ売れ筋ベストテン「デジタル一眼カメラ用交換レンズ」2026年12月上期ランキング ショッピングサイト「ヨドバシ・ドット・コム」と全国24店舗のヨドバシカメラでの売上を集計した12月上期の「デジタル一眼カメラ...",
    "date": "2026-12-27T08:15:13+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/k-9.html",
-   "desc": "Pentax & Ricoh Rumorsに、最近ディスコンになったペンタックスKマウントレンズのリストが掲載されています。",
-   "date": "2026-12-27T04:29:31+00:00"
   },
   {
    "key": "capa",
@@ -155,20 +157,6 @@
    "link": "https://www.kitamura.jp/shasha/fujifilm/x-t6-20261227/",
    "desc": "はじめに 『FUJIFILM X-T6』は新開発の裏面照射型4020万画素センサー「X-Trans CMOS 6HR」と「X-Processor 6」の画像処理エンジンを搭載したAPS-Cサイズのミラーレス一眼カメラで、 […]",
    "date": "2026-12-27T01:00:00+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "ヨドバシの12月上期のランキングで「α7V」「α7CII」がワンツー、「PEN」はランク外に（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/127v7ciipen.html",
-   "desc": "CAPA CAMERA WEBに、ヨドバシカメラの12月上期のレンズ交換式カメラの売上トップ10が掲載されています。",
-   "date": "2026-12-26T10:47:11+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "パナソニック「LUMIX S1H」がディスコンに（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/lumix-s1h-1.html",
-   "desc": "独立写真家協会が、パナソニックLUMIX S1Hの生産終了に関する情報を投稿しています。",
-   "date": "2026-12-26T09:53:49+00:00"
   },
   {
    "key": "capa",
@@ -206,13 +194,6 @@
    "date": "2026-12-26T01:15:52+00:00"
   },
   {
-   "key": "digicame",
-   "title": "登場が噂されているニコンの新製品リスト（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/post-1980.html",
-   "desc": "Nikon Rumorsに、ニコンから登場が噂されている新製品の最新のリストが掲載されています。",
-   "date": "2026-12-25T08:45:54+00:00"
-  },
-  {
    "key": "capa",
    "title": "サスペンションで体感重量を軽減する無重力バックパック「LUXXe メトロ AGS バックパック」",
    "link": "https://getnavi.jp/capa/news/513257/",
@@ -227,32 +208,11 @@
    "date": "2026-12-25T06:00:57+00:00"
   },
   {
-   "key": "capa",
-   "title": "現場情報から記録まで、風景撮影お役立ちアプリが完成！「KANIフィルターアプリ」露出計算も可能",
-   "link": "https://getnavi.jp/capa/news/513234/",
-   "desc": "ロカユニバーサルデザインは、風景撮影のための情報確認機能と撮影記録機能を持つスマートフォン・タブレット向けアプリ「KANI-Filter」(KANIフィルターアプリ) iOS / iPadOS版を2026年12月22日に...",
-   "date": "2026-12-25T02:15:10+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "ソニーが2027年に発表する新製品は？（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/7ciii7crii2027.html",
-   "desc": "SonyAlphaRumorsのYouTubeチャンネルで、これまでの噂から2027年に登場するソニーの新製品を予想する動画が公開されています。",
-   "date": "2026-12-24T10:27:22+00:00"
-  },
-  {
    "key": "shasha",
    "title": "野鳥＆動物を撮る、自由に。マイクロフォーサーズの可能性 OM SYSTEM M.ZUIKO DIGITAL ED 50-200mm F2.8 IS PRO レビュー",
    "link": "https://www.kitamura.jp/shasha/omsystem/m-zuiko-digital-ed-50-200mm-f2-8-is-pro-4-20261224/",
    "desc": "はじめに｜野鳥＆動物撮影の一つの選択肢 最近、野鳥を撮るのが楽しくてたまらない。この記事を読んでいる方の中にも、そんな方がたくさんいらっしゃるのかもしれない。 「ああああ可愛い。なんて可愛いの。」野鳥を撮影していると、そ […]",
    "date": "2026-12-24T07:00:35+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "パナソニック、富士フイルム、キヤノンが認証機関に未発表カメラを登録（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/post-1979.html",
-   "desc": "E8M_8888が、パナソニック、富士フイルム、キヤノンの未発表カメラの登録に関する情報を投稿しています。",
-   "date": "2026-12-24T05:04:54+00:00"
   },
   {
    "key": "shasha",
@@ -262,25 +222,11 @@
    "date": "2026-12-23T07:00:42+00:00"
   },
   {
-   "key": "digicame",
-   "title": "ニコンがクラシックデザインの非常に小さいフルサイズカメラを発表？（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/post-1978.html",
-   "desc": "Nikon Rumorsに、ニコンが次に発表する新しいZマウントカメラに関する信憑性の高い噂が掲載されています。",
-   "date": "2026-12-23T04:56:10+00:00"
-  },
-  {
    "key": "shasha",
    "title": "サムヤン AF 14-24mm F2.8 Lマウント｜軽量&フィルター装着可能な明るい超広角ズーム",
    "link": "https://www.kitamura.jp/shasha/samyang/af-14-24mm-f2-8-2-20261222/",
    "desc": "はじめに みなさんこんにちは！セルフポートレート写真家のRinatyです。 今日は私が愛用している超広角ズームレンズを紹介します。 今回ご紹介するのは、SAMYANG AF 14-24mm F2.8です。 私はLUMIX […]",
    "date": "2026-12-22T07:00:36+00:00"
-  },
-  {
-   "key": "shasha",
-   "title": "佐藤俊斗 × ポートレート Vol.22 ビューティー・ファッション・ポートレートを撮り分ける",
-   "link": "https://www.kitamura.jp/shasha/sony/a7r-v-8-20261221/",
-   "desc": "はじめに こんにちは。フォトグラファーの佐藤俊斗です。 今回は林佑香さんを撮影した作品をご紹介します。 撮影では2つのスタイリングを使い、ビューティー、ポートレート、ファッションという3つの見せ方に展開しました。 同じ人 […]",
-   "date": "2026-12-21T07:00:13+00:00"
   }
  ]
 }
