@@ -1,27 +1,76 @@
 {
- "updated": "2026-12-27T23:52:08+00:00",
+ "updated": "2026-12-28T06:29:59+00:00",
  "failed": [],
  "items": [
   {
    "key": "dcwatch",
-   "title": "週刊アンケート：【質問】メインのカメラ、いつ買った？",
-   "link": "https://dc.watch.impress.co.jp/docs/enquete/2168249.html",
+   "title": "富士スピードウェイにF1マシンや旧車、D1車両が集結 「モーターファンフェスタ 2027」開催",
+   "link": "https://dc.watch.impress.co.jp/docs/news/event/2168565.html",
+   "desc": "「モーターファンフェスタ 2027」が、2027年4月18日（日）に開催される。会場は静岡県の富士スピードウェイ。入場は無料（一部コンテンツは有料）。",
+   "date": "2026-12-28T06:09:33+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "新宿 北村写真機店「2027年 初売り・福袋・新春イベント」が1月2日（土）から",
+   "link": "https://dc.watch.impress.co.jp/docs/news/event/2168554.html",
+   "desc": "「新宿 北村写真機店」で、「2027年 初売り・福袋・新春イベント」が2027年1月2日（土）より開催される。",
+   "date": "2026-12-28T05:44:48+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
+   "desc": "L-rumorsのYouTubeサイトで、パナソニックLUMIX S9IIとその他の新製品に関する噂が公開されています。",
+   "date": "2026-12-28T04:50:39+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "三脚OKのカメラエリアも…第2回「貝塚EXPO花火大会」が2027年4月に開催",
+   "link": "https://dc.watch.impress.co.jp/docs/news/event/2168533.html",
+   "desc": "「第2回 貝塚EXPO花火大会2027 in Osaka Nishikinohama」が、大阪府貝塚市の府営二色の浜公園BLUEPARKで開催される。開催日は2027年4月3日（土）。",
+   "date": "2026-12-28T04:42:55+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "結果発表！「デジカメ Watch アワード 2026」 - 名機の名を受け継ぐ「あのモデル」が大差で1位に",
+   "link": "https://dc.watch.impress.co.jp/docs/special/dcaward/2168203.html",
    "desc": "",
-   "date": "2026-12-27T23:00:00+00:00"
+   "date": "2026-12-28T03:00:00+00:00"
   },
   {
    "key": "dcwatch",
-   "title": "岡嶋和幸の「あとで買う」 2,068点目：進化し続けるニコンZシリーズの魅力を再発見 - デジカメ Watch",
-   "link": "https://dc.watch.impress.co.jp/docs/column/okajima/2168393.html",
-   "desc": "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお",
-   "date": "2026-12-27T22:00:00+00:00"
+   "title": "ダイハツ「タント」「タフト」のコンセプトカーが東京オートサロンに",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2167867.html",
+   "desc": "ダイハツ工業株式会社は、2027年1月15日（金）～1月17日（日）に幕張メッセで開催される「東京オートサロン2027」に、軽トールワゴン「タント」のコンセプトカーなどを出展する。",
+   "date": "2026-12-28T02:30:00+00:00"
+  },
+  {
+   "key": "capa",
+   "title": "ビリンガム定番“ハドレー”の伝統を受け継ぐ美フォルム・メッセンジャーバッグ「ICON」",
+   "link": "https://getnavi.jp/capa/news/513229/",
+   "desc": "オリエンタルホビーは、Billingham (ビリンガム) のメッセンジャーバッグ「ICON (アイコン)」を2026年12月8日に発売しました。全4色展開で、価格は63,360円 (税込)。 「ICON」...",
+   "date": "2026-12-28T02:15:43+00:00"
   },
   {
    "key": "dcwatch",
-   "title": "私はこれを買いました！：撮影現場の雰囲気をつくるスピーカー Beosound A5（吉村永）",
-   "link": "https://dc.watch.impress.co.jp/docs/review/buy/2168209.html",
-   "desc": "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）",
-   "date": "2026-12-27T22:00:00+00:00"
+   "title": "国宝・五重塔と数万個の竹あかりが魅せる「東寺月回廊」 人気を博した京都のライトアップイベントが再び",
+   "link": "https://dc.watch.impress.co.jp/docs/news/event/2168442.html",
+   "desc": "東海旅客鉄道株式会社（JR東海）は、京都市南区の東寺において、冬の特別ライトアップイベント「東寺月回廊」を2027年2月3日（水）から3月14日（日）まで開催する。",
+   "date": "2026-12-28T02:15:00+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "「Coleman」のカメラ用ショルダーバッグにXLサイズ 保温・保冷が可能なペットボトルポケットを装備",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2167758.html",
+   "desc": "株式会社エツミは、アウトドアブランド「Coleman」のショルダーカメラバッグにXLサイズを追加し、12月25日（金）に発売した。",
+   "date": "2026-12-28T01:58:45+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "交換レンズレビュー：順光と逆光で描写が変わる2万円以下の超広角パンケーキ Sigma FP2に似合う小型レンズその2——7Artisans 18mm F5.6",
+   "link": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168408.html",
+   "desc": "小さなボディが特徴の「Sigma FP2」（以下FP2）なら、ぜひ試してみたいのがパンケーキレンズ。薄型で軽量なのでFP2にマッチすること請け合いだ。",
+   "date": "2026-12-28T00:00:00+00:00"
   },
   {
    "key": "petapixel",
@@ -87,25 +136,11 @@
    "date": "2026-12-27T08:15:13+00:00"
   },
   {
-   "key": "dcwatch",
-   "title": "私はこれを買いました！：ピットでのポートレート撮影に新しい距離感をくれた1本 RF135mm F1.8 L IS USM（小林稔）",
-   "link": "https://dc.watch.impress.co.jp/docs/review/buy/2167908.html",
-   "desc": "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）",
-   "date": "2026-12-27T06:00:00+00:00"
-  },
-  {
    "key": "digicame",
    "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
    "link": "https://digicame-info.com/2026/12/k-9.html",
    "desc": "Pentax & Ricoh Rumorsに、最近ディスコンになったペンタックスKマウントレンズのリストが掲載されています。",
    "date": "2026-12-27T04:29:31+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "交換レンズレビュー：高いビルドクオリティと安定した画質・AF性能 Sigma FP2に似合う小型レンズその1——Sigma 45mm F2.8 DG DN｜Contemporary",
-   "link": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168365.html",
-   "desc": "35mmフルサイズセンサー搭載で世界最小のミラーレスカメラ「Sigma FP2」（以下FP2）が11月に登場した。",
-   "date": "2026-12-27T03:00:00+00:00"
   },
   {
    "key": "capa",
@@ -120,20 +155,6 @@
    "link": "https://www.kitamura.jp/shasha/fujifilm/x-t6-20261227/",
    "desc": "はじめに 『FUJIFILM X-T6』は新開発の裏面照射型4020万画素センサー「X-Trans CMOS 6HR」と「X-Processor 6」の画像処理エンジンを搭載したAPS-Cサイズのミラーレス一眼カメラで、 […]",
    "date": "2026-12-27T01:00:00+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "私はこれを買いました！：まるで紙に描く感覚のタブレット MovinkPad 11（飯田ともき）",
-   "link": "https://dc.watch.impress.co.jp/docs/review/buy/2168128.html",
-   "desc": "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）",
-   "date": "2026-12-27T00:00:00+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "岡嶋和幸の「あとで買う」 2,067点目：小さく折りたためて携行しやすいレインカバー - デジカメ Watch",
-   "link": "https://dc.watch.impress.co.jp/docs/column/okajima/2168361.html",
-   "desc": "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお",
-   "date": "2026-12-26T22:00:00+00:00"
   },
   {
    "key": "digicame",
@@ -162,13 +183,6 @@
    "link": "https://www.kitamura.jp/shasha/article/photo-exhibition-127-20261226/",
    "desc": "写真展「瞬撮 -SHUNSATSU-」 2027年1月6日（水）から1月16日（土）まで、東京・両国のピクトリコ ショップ＆ギャラリーにて、航空写真家・A☆50/Akira Igarashiさんの写真展「瞬撮 -SHUN […]",
    "date": "2026-12-26T07:00:39+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "私はこれを買いました！：可変絞りより驚いたのは標準カメラの写り iPhone 18 Pro Max（中原一雄）",
-   "link": "https://dc.watch.impress.co.jp/docs/review/buy/2166200.html",
-   "desc": "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）",
-   "date": "2026-12-26T06:00:00+00:00"
   },
   {
    "key": "capa",
@@ -220,13 +234,6 @@
    "date": "2026-12-25T02:15:10+00:00"
   },
   {
-   "key": "capa",
-   "title": "写真家20名が捉えた全国約100か所の絶景を堪能できる写真集『あなたに贈る日本の美しい風景』",
-   "link": "https://getnavi.jp/capa/news/513225/",
-   "desc": "日本風景写真家協会員による写真集『あなたに贈る日本の美しい風景』が、2026年12月23日に発売されました。 日本風景写真家協会は、自然風景をライフワークとしているプロ写真家の集団。本書には、日本風景写真家...",
-   "date": "2026-12-25T01:15:28+00:00"
-  },
-  {
    "key": "digicame",
    "title": "ソニーが2027年に発表する新製品は？（デジカメinfo）",
    "link": "https://digicame-info.com/2026/12/7ciii7crii2027.html",
@@ -260,13 +267,6 @@
    "link": "https://digicame-info.com/2026/12/post-1978.html",
    "desc": "Nikon Rumorsに、ニコンが次に発表する新しいZマウントカメラに関する信憑性の高い噂が掲載されています。",
    "date": "2026-12-23T04:56:10+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/20273.html",
-   "desc": "SonyAlphaRumorsに、ソニーの1月と2月の新製品発表に関する信憑性の高い情報が掲載されています。",
-   "date": "2026-12-23T04:12:14+00:00"
   },
   {
    "key": "shasha",
