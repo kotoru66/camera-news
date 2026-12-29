@@ -1,9 +1,63 @@
 {
- "updated": "2026-12-28T17:48:15+00:00",
- "failed": [
-  "digicame"
- ],
+ "updated": "2026-12-29T01:53:32+00:00",
+ "failed": [],
  "items": [
+  {
+   "key": "dcwatch",
+   "title": "ウォーホルも着た「フォトグラファージャケット」を現代風に renoma PARISの名品がベース フィルムが収納できるマルチポケット付き",
+   "link": "https://dc.watch.impress.co.jp/docs/news/2168698.html",
+   "desc": "株式会社ジュンが運営するコンセプトストア「V.A.（ヴイエー）」は、フランスのファッションブランドrenoma PARISとコラボレーションしたジャケットを2027年1月2日（土）に発売する。価格は6万6,000円。",
+   "date": "2026-12-29T01:42:46+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "私はこれを買いました！：うっかり者の小さな相棒 Xiaomi Tag（吉村和敏）",
+   "link": "https://dc.watch.impress.co.jp/docs/review/buy/2168206.html",
+   "desc": "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）",
+   "date": "2026-12-29T00:00:00+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "‘The Sopranos’ Has Been Remastered in 4K Using The Original 35mm Camera Negatives",
+   "link": "https://petapixel.com/2026/12/28/the-sopranos-has-been-remastered-in-4k-using-the-original-35mm-camera-negatives/",
+   "desc": "The Sopranos, widely regarded as one of the greatest and most influential television shows of all time, has been remastered in 4K.",
+   "date": "2026-12-28T23:00:44+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "岡嶋和幸の「あとで買う」 2,069点目：足元の蒸れや冷えに対応するフットレスト - デジカメ Watch",
+   "link": "https://dc.watch.impress.co.jp/docs/column/okajima/2168451.html",
+   "desc": "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお",
+   "date": "2026-12-28T22:00:00+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Songdian Shows Off Its First Micro Four Thirds Lens, a 14-100mm f/2.8-4.5 Zoom",
+   "link": "https://petapixel.com/2026/12/28/songdian-shows-off-its-first-micro-four-thirds-lens-a-14-100mm-f-2-8-4-5-zoom/",
+   "desc": "Songdian joined Micro Four Thirds in February, and promptly promised to make a new Micro Four Thirds camera and lens. The company ",
+   "date": "2026-12-28T21:49:29+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "NFL QB Bryce Young Gave His O-Line Fujifilm X-T30 III Kits for Christmas",
+   "link": "https://petapixel.com/2026/12/28/nfl-qb-bryce-young-gave-his-o-line-fujifilm-x-t30-iii-kits-for-christmas/",
+   "desc": "It's a growing tradition for NFL quarterbacks to give special Christmas gifts to their offensive linemen, the players who are the ",
+   "date": "2026-12-28T19:52:27+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "Haida’s New Kit Lets You Use Filters With Sony’s 8-14mm Fisheye Zoom",
+   "link": "https://petapixel.com/2026/12/28/haidas-new-kit-lets-you-use-filters-with-sonys-8-14mm-fisheye-zoom/",
+   "desc": "Haida has released a rear-mounted filter kit for the Sony 8-14mm f/3.5 Fisheye G, pairing four neutral density (ND) filters with a",
+   "date": "2026-12-28T19:00:39+00:00"
+  },
+  {
+   "key": "petapixel",
+   "title": "FCC Finalizes Import and Sales Ban On Rebranded DJI Products, Including Xtra",
+   "link": "https://petapixel.com/2026/12/28/fcc-finalizes-import-and-sales-ban-on-rebranded-dji-products-including-xtra/",
+   "desc": "The FCC has finalized restrictions on importing and marketing previously authorized cameras and drones it identifies as rebranded ",
+   "date": "2026-12-28T18:00:39+00:00"
+  },
   {
    "key": "petapixel",
    "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound From a Vinyl Record",
@@ -26,32 +80,11 @@
    "date": "2026-12-28T16:00:35+00:00"
   },
   {
-   "key": "petapixel",
-   "title": "You Can Build This Open-Source Film Processor at Home",
-   "link": "https://petapixel.com/2026/12/28/you-can-build-this-open-source-film-processor-at-home/",
-   "desc": "PanterLA 1.1 is an open-source rotary film processor designed to make temperature-controlled home development more affordable usin",
-   "date": "2026-12-28T15:25:55+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Photographer Captures Heart-Stopping Moment Leopard Leaps Over Crocodile to Escape its Jaws",
-   "link": "https://petapixel.com/2026/12/28/photographer-captures-heart-stopping-moment-leopard-leaps-over-crocodile-to-escape-its-jaws/",
-   "desc": "A photographer captured the astonishing moment a leopard leaped over a crocodile to escape its jaws. [Read More]",
-   "date": "2026-12-28T14:00:40+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Photojournalists Reflect on the Most Powerful Images They Took in 2026",
-   "link": "https://petapixel.com/2026/12/28/photojournalists-reflect-on-the-most-powerful-images-they-took-in-2026/",
-   "desc": "The year 2026 is almost in the books, and as is customary, people and organizations are looking back at what went down during the ",
-   "date": "2026-12-28T12:25:20+00:00"
-  },
-  {
-   "key": "petapixel",
-   "title": "Younger People Are Increasingly Rejecting AI-Generated Content",
-   "link": "https://petapixel.com/2026/12/28/younger-people-are-increasingly-rejecting-ai-generated-content/",
-   "desc": "Good news for humans: a growing number of consumers are rejecting AI-generated content, with younger audiences emerging as some of",
-   "date": "2026-12-28T11:27:01+00:00"
+   "key": "digicame",
+   "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/7siv-3.html",
+   "desc": "SonyAlphaRumorsに、ソニー「α7SIV」の初めてのリーク画像といくつかの追加情報が掲載されています。",
+   "date": "2026-12-28T15:32:18+00:00"
   },
   {
    "key": "dcwatch",
@@ -103,25 +136,11 @@
    "date": "2026-12-28T06:09:33+00:00"
   },
   {
-   "key": "dcwatch",
-   "title": "新宿 北村写真機店「2027年 初売り・福袋・新春イベント」が1月2日（土）から",
-   "link": "https://dc.watch.impress.co.jp/docs/news/event/2168554.html",
-   "desc": "「新宿 北村写真機店」で、「2027年 初売り・福袋・新春イベント」が2027年1月2日（土）より開催される。",
-   "date": "2026-12-28T05:44:48+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "三脚OKのカメラエリアも…第2回「貝塚EXPO花火大会」が2027年4月に開催",
-   "link": "https://dc.watch.impress.co.jp/docs/news/event/2168533.html",
-   "desc": "「第2回 貝塚EXPO花火大会2027 in Osaka Nishikinohama」が、大阪府貝塚市の府営二色の浜公園BLUEPARKで開催される。開催日は2027年4月3日（土）。",
-   "date": "2026-12-28T04:42:55+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "結果発表！「デジカメ Watch アワード 2026」 - 名機の名を受け継ぐ「あのモデル」が大差で1位に",
-   "link": "https://dc.watch.impress.co.jp/docs/special/dcaward/2168203.html",
-   "desc": "",
-   "date": "2026-12-28T03:00:00+00:00"
+   "key": "digicame",
+   "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
+   "desc": "L-rumorsのYouTubeサイトで、パナソニックLUMIX S9IIとその他の新製品に関する噂が公開されています。",
+   "date": "2026-12-28T04:50:39+00:00"
   },
   {
    "key": "capa",
@@ -131,18 +150,18 @@
    "date": "2026-12-28T02:15:43+00:00"
   },
   {
-   "key": "petapixel",
-   "title": "Analog Photographers, You Have Just a Few More Days To Have Your Voice Heard",
-   "link": "https://petapixel.com/2026/12/27/analog-photographers-you-have-just-a-few-more-days-to-have-your-voice-heard/",
-   "desc": "FilmFocus and PetaPixel have teamed up to bring the annual film photography survey produced by Kimiyasu Morikawa to a global audie",
-   "date": "2026-12-27T18:00:13+00:00"
-  },
-  {
    "key": "capa",
    "title": "レンズ売れ筋トップ10！ ニコンの5倍標準ズームが5か月ぶりにトップ3入り【ヨドバシカメラ売れ筋ランキング】",
    "link": "https://getnavi.jp/capa/news/513366/",
    "desc": "ヨドバシカメラ売れ筋ベストテン「デジタル一眼カメラ用交換レンズ」2026年12月上期ランキング ショッピングサイト「ヨドバシ・ドット・コム」と全国24店舗のヨドバシカメラでの売上を集計した12月上期の「デジタル一眼カメラ...",
    "date": "2026-12-27T08:15:13+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/k-9.html",
+   "desc": "Pentax & Ricoh Rumorsに、最近ディスコンになったペンタックスKマウントレンズのリストが掲載されています。",
+   "date": "2026-12-27T04:29:31+00:00"
   },
   {
    "key": "capa",
@@ -157,6 +176,20 @@
    "link": "https://www.kitamura.jp/shasha/fujifilm/x-t6-20261227/",
    "desc": "はじめに 『FUJIFILM X-T6』は新開発の裏面照射型4020万画素センサー「X-Trans CMOS 6HR」と「X-Processor 6」の画像処理エンジンを搭載したAPS-Cサイズのミラーレス一眼カメラで、 […]",
    "date": "2026-12-27T01:00:00+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "ヨドバシの12月上期のランキングで「α7V」「α7CII」がワンツー、「PEN」はランク外に（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/127v7ciipen.html",
+   "desc": "CAPA CAMERA WEBに、ヨドバシカメラの12月上期のレンズ交換式カメラの売上トップ10が掲載されています。",
+   "date": "2026-12-26T10:47:11+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "パナソニック「LUMIX S1H」がディスコンに（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/lumix-s1h-1.html",
+   "desc": "独立写真家協会が、パナソニックLUMIX S1Hの生産終了に関する情報を投稿しています。",
+   "date": "2026-12-26T09:53:49+00:00"
   },
   {
    "key": "capa",
@@ -194,6 +227,13 @@
    "date": "2026-12-26T01:15:52+00:00"
   },
   {
+   "key": "digicame",
+   "title": "登場が噂されているニコンの新製品リスト（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/post-1980.html",
+   "desc": "Nikon Rumorsに、ニコンから登場が噂されている新製品の最新のリストが掲載されています。",
+   "date": "2026-12-25T08:45:54+00:00"
+  },
+  {
    "key": "capa",
    "title": "サスペンションで体感重量を軽減する無重力バックパック「LUXXe メトロ AGS バックパック」",
    "link": "https://getnavi.jp/capa/news/513257/",
@@ -208,11 +248,25 @@
    "date": "2026-12-25T06:00:57+00:00"
   },
   {
+   "key": "digicame",
+   "title": "ソニーが2027年に発表する新製品は？（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/7ciii7crii2027.html",
+   "desc": "SonyAlphaRumorsのYouTubeチャンネルで、これまでの噂から2027年に登場するソニーの新製品を予想する動画が公開されています。",
+   "date": "2026-12-24T10:27:22+00:00"
+  },
+  {
    "key": "shasha",
    "title": "野鳥＆動物を撮る、自由に。マイクロフォーサーズの可能性 OM SYSTEM M.ZUIKO DIGITAL ED 50-200mm F2.8 IS PRO レビュー",
    "link": "https://www.kitamura.jp/shasha/omsystem/m-zuiko-digital-ed-50-200mm-f2-8-is-pro-4-20261224/",
    "desc": "はじめに｜野鳥＆動物撮影の一つの選択肢 最近、野鳥を撮るのが楽しくてたまらない。この記事を読んでいる方の中にも、そんな方がたくさんいらっしゃるのかもしれない。 「ああああ可愛い。なんて可愛いの。」野鳥を撮影していると、そ […]",
    "date": "2026-12-24T07:00:35+00:00"
+  },
+  {
+   "key": "digicame",
+   "title": "パナソニック、富士フイルム、キヤノンが認証機関に未発表カメラを登録（デジカメinfo）",
+   "link": "https://digicame-info.com/2026/12/post-1979.html",
+   "desc": "E8M_8888が、パナソニック、富士フイルム、キヤノンの未発表カメラの登録に関する情報を投稿しています。",
+   "date": "2026-12-24T05:04:54+00:00"
   },
   {
    "key": "shasha",
