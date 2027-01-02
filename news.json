@@ -1,7 +1,28 @@
 {
- "updated": "2027-01-01T23:36:41+00:00",
+ "updated": "2027-01-02T06:11:11+00:00",
  "failed": [],
  "items": [
+  {
+   "key": "dcwatch",
+   "title": "新製品レビュー：携帯性と撮影性能を両立した定番モデル：α7C II 10万〜20万円台で買える現行フルサイズミラーレスカメラ（その2）",
+   "link": "https://dc.watch.impress.co.jp/docs/review/newproduct/2168819.html",
+   "desc": "ソニー「α7C II」は、2023年10月に発売された35mmフルサイズセンサー搭載のミラーレスカメラである。小型・軽量なボディに有効約3,300万画素の裏面照射型CMOSセンサーと高性能な画像処理エンジンを搭載し、静止画・動画の両面で高い性能を実現している。",
+   "date": "2027-01-02T06:00:00+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "インタビュー：「忘れてしまうから、過去は美しい」――あえて消えていく“氷写真”とは",
+   "link": "https://dc.watch.impress.co.jp/docs/interview/2166329.html",
+   "desc": "見る人の記憶を揺さぶる不思議な表現作品「氷写真」を紹介する。制作を手がけるのは、北海道出身の写真家・上木大汽さん。都内の自宅アトリエにお邪魔し、その唯一無二の表現が生まれた背景と制作現場を取材した。",
+   "date": "2027-01-02T03:00:00+00:00"
+  },
+  {
+   "key": "dcwatch",
+   "title": "クルマとカメラ、車中泊 貼るだけで雨の日の視界がクリアに！ カーメイト「ゼロワイパー」をドアミラーとヘッドライトで試す - デジカメ Watch",
+   "link": "https://dc.watch.impress.co.jp/docs/column/carcamera/2168512.html",
+   "desc": "星図ってご存じ？ その名の通り星の地図なんですが、昨今はすべて星空シミュレーションアプリになってしまったので、紙の本はほぼ見かけなくなってしまいました。かつては星図から星雲や星団の位置を読み取り、望遠鏡の目盛りを合わせて肉眼では見えない星を導入したものでした。",
+   "date": "2027-01-02T00:00:00+00:00"
+  },
   {
    "key": "dcwatch",
    "title": "岡嶋和幸の「あとで買う」 2,073点目：お気に入りルームソックスにショート丈があった - デジカメ Watch",
@@ -87,13 +108,6 @@
    "date": "2026-12-31T22:00:00+00:00"
   },
   {
-   "key": "dcwatch",
-   "title": "カメラバカにつける薬 in デジカメ Watch：ライカ警察が消えた？ 2027年にトイカメラが来てる話",
-   "link": "https://dc.watch.impress.co.jp/docs/comic/clinic/2168265.html",
-   "desc": "",
-   "date": "2026-12-31T21:00:00+00:00"
-  },
-  {
    "key": "petapixel",
    "title": "Can Nikon Afford a Seven-Year Flagship Cycle?",
    "link": "https://petapixel.com/2026/12/31/can-nikon-afford-a-seven-year-flagship-cycle/",
@@ -136,25 +150,11 @@
    "date": "2026-12-31T08:15:19+00:00"
   },
   {
-   "key": "dcwatch",
-   "title": "交換レンズレビュー：絞り開放で常用したくなるAF単焦点レンズ Sigma FP2に似合う小型レンズその5——SG-image AF 35mm F2.2",
-   "link": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168745.html",
-   "desc": "「Sigma FP2」（以下FP2）にマッチする小型レンズを紹介している本連載。今回は「SG-image」のレンズを取り上げる。",
-   "date": "2026-12-31T06:00:00+00:00"
-  },
-  {
    "key": "digicame",
    "title": "パナソニックが1月23日にイベントを開催、「LUMIX S9 II」発表の可能性あり？（デジカメinfo）",
    "link": "https://digicame-info.com/2026/12/123lumix-s9-ii.html",
    "desc": "43rumorsにパナソニックが、1月23日に開催するイベントでの新製品発表を予想する記事が掲載されています。",
    "date": "2026-12-31T05:47:45+00:00"
-  },
-  {
-   "key": "dcwatch",
-   "title": "私はこれを買いました！：うっかり触ったのが運の尽き LUMIX L10（赤城耕一）",
-   "link": "https://dc.watch.impress.co.jp/docs/review/buy/2168237.html",
-   "desc": "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）",
-   "date": "2026-12-31T03:00:00+00:00"
   },
   {
    "key": "capa",
