@@ -1,7 +1,23 @@
 {
- "updated": "2027-01-02T06:11:11+00:00",
- "failed": [],
+ "updated": "2027-01-02T13:43:22+00:00",
+ "failed": [
+  "digicame"
+ ],
  "items": [
+  {
+   "key": "petapixel",
+   "title": "Photographer Documents the Lasting Impact of Northern Ireland’s Troubles",
+   "link": "https://petapixel.com/2027/01/02/photographer-documents-the-lasting-impact-of-northern-irelands-troubles/",
+   "desc": "A photographer returned to Belfast, Ireland, more than 30 years after first visiting the city during the Troubles, documenting how",
+   "date": "2027-01-02T12:00:32+00:00"
+  },
+  {
+   "key": "capa",
+   "title": "小型ミラーレスも入るコールマンの「ショルダーポーチL」身の回り品をまとめて持ち運べる収納力",
+   "link": "https://getnavi.jp/capa/news/513612/",
+   "desc": "エツミは、アウトドアブランド「Coleman (コールマン)」のライセンスモデル「ショルダーポーチL」3色を2026年12月25日に発売した。 コンパクトデジタルカメラ、スマートフォン、文庫本、財布などをま...",
+   "date": "2027-01-02T08:15:12+00:00"
+  },
   {
    "key": "dcwatch",
    "title": "新製品レビュー：携帯性と撮影性能を両立した定番モデル：α7C II 10万〜20万円台で買える現行フルサイズミラーレスカメラ（その2）",
@@ -38,13 +54,6 @@
    "date": "2027-01-01T17:00:13+00:00"
   },
   {
-   "key": "digicame",
-   "title": "ニコンのコンパクトZマウントカメラは1月13日頃に発表？（デジカメinfo）",
-   "link": "https://digicame-info.com/2027/01/z113.html",
-   "desc": "Nikon Rumorsに、ニコンのコンパクトZマウントカメラの発表日とこれまで判明している情報のまとめが掲載されています。",
-   "date": "2027-01-01T15:10:52+00:00"
-  },
-  {
    "key": "petapixel",
    "title": "Two Sony G Master Zooms Lead the List of Best-Selling Lenses in 2026",
    "link": "https://petapixel.com/2027/01/01/two-sony-g-master-zooms-lead-the-list-of-best-selling-lenses-in-2026/",
@@ -57,13 +66,6 @@
    "link": "https://petapixel.com/2027/01/01/start-2027-with-these-camera-and-photography-gear-deals/",
    "desc": "Getting into photography in 2027 doesn't have to mean spending a fortune on a camera system right away. Whether you're looking for",
    "date": "2027-01-01T13:00:04+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "キヤノンから2027年に登場する新製品を予想する（デジカメinfo）",
-   "link": "https://digicame-info.com/2027/01/2027-6.html",
-   "desc": "Canon Rumorsに、これまでの噂からキヤノンの2027年の新製品を予想する記事が掲載されています。",
-   "date": "2027-01-01T05:22:38+00:00"
   },
   {
    "key": "dcwatch",
@@ -122,27 +124,6 @@
    "date": "2026-12-31T19:00:17+00:00"
   },
   {
-   "key": "petapixel",
-   "title": "The Sony a7 V Is the Best-Selling Camera of 2026",
-   "link": "https://petapixel.com/2026/12/31/the-sony-a7-v-is-the-best-selling-camera-of-2026/",
-   "desc": "Major Japanese photography retailer Map Camera has unveiled its list of best-selling cameras of 2026, an eclectic mix of new and o",
-   "date": "2026-12-31T16:09:37+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "あけましておめでとうございます（デジカメinfo）",
-   "link": "https://digicame-info.com/2027/01/post-1981.html",
-   "desc": "あけましておめでとうございます。昨年は大変多くの方に当サイトを訪問していただき、また多くのコメントを投稿していただき本当にありがとうございました。本年もどうぞよろしくお願いいたします。",
-   "date": "2026-12-31T15:01:30+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "マップカメラの2026年カメラ販売数トップ10（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/202610-1.html",
-   "desc": "MMAP TIMESとMapCamera公式チャンネルで、2026年の同店のカメラの販売数ランキングが公開されています。",
-   "date": "2026-12-31T08:59:51+00:00"
-  },
-  {
    "key": "capa",
    "title": "コールマンのショルダーバッグにXLサイズ登場！ 日常使いから望遠撮影まで対応する大容量",
    "link": "https://getnavi.jp/capa/news/513596/",
@@ -150,25 +131,11 @@
    "date": "2026-12-31T08:15:19+00:00"
   },
   {
-   "key": "digicame",
-   "title": "パナソニックが1月23日にイベントを開催、「LUMIX S9 II」発表の可能性あり？（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/123lumix-s9-ii.html",
-   "desc": "43rumorsにパナソニックが、1月23日に開催するイベントでの新製品発表を予想する記事が掲載されています。",
-   "date": "2026-12-31T05:47:45+00:00"
-  },
-  {
    "key": "capa",
    "title": "最後までデッドヒートが続いた「流し撮りGP 2026」年間チャンピオンの傑作レース写真を一挙公開",
    "link": "https://getnavi.jp/capa/special/513382/",
    "desc": "CAPAのモータースポーツフォトコンテスト「流し撮りGP 2026」年間チャンピオンは、中谷洋 (なかたに ひろし) さんに決定しました。 終盤戦まで続いた鈴木幸男さん (年間ランキング2位) とのデッドヒートに打ち勝ち...",
    "date": "2026-12-31T02:15:22+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "ニコンは「Z9II」の完成を待たずにEXPEED8を次機種から投入するべき（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/z9iiexpeed8.html",
-   "desc": "E8M_8888が、ニコンの開発の遅れと、同社の今後の戦略に対する見解を投稿しています。",
-   "date": "2026-12-30T08:29:36+00:00"
   },
   {
    "key": "capa",
@@ -199,20 +166,6 @@
    "date": "2026-12-29T02:15:52+00:00"
   },
   {
-   "key": "digicame",
-   "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/z-853.html",
-   "desc": "Nikon Rumorsに、ニコンのコンパクトフルサイズZマウントカメラのAI生成の予想画像と追加情報が掲載されています。",
-   "date": "2026-12-29T01:30:35+00:00"
-  },
-  {
-   "key": "digicame",
-   "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
-   "link": "https://digicame-info.com/2026/12/7siv-3.html",
-   "desc": "SonyAlphaRumorsに、ソニー「α7SIV」の初めてのリーク画像といくつかの追加情報が掲載されています。",
-   "date": "2026-12-28T15:32:18+00:00"
-  },
-  {
    "key": "capa",
    "title": "コンデジ売れ筋トップ10！ 富士フイルム「X half」が久々にランクイン【ヨドバシカメラ売れ筋ランキング】",
    "link": "https://getnavi.jp/capa/news/513371/",
@@ -225,13 +178,6 @@
    "link": "https://www.kitamura.jp/shasha/article/how-to-shoot-in-winter-20261228/",
    "desc": "はじめに 冷え込む日が増え、本格的な冬がやってきましたね。今回は冬に楽しめる撮影アイデアとして、10人の写真家の記事をまとめました。華やかなイルミネーションや雪、室内、冬の日差しを活かした表現など、身近な場所で実践できる […]",
    "date": "2026-12-28T07:00:17+00:00"
-  },
-  {
-   "key": "capa",
-   "title": "ビリンガム定番“ハドレー”の伝統を受け継ぐ美フォルム・メッセンジャーバッグ「ICON」",
-   "link": "https://getnavi.jp/capa/news/513229/",
-   "desc": "オリエンタルホビーは、Billingham (ビリンガム) のメッセンジャーバッグ「ICON (アイコン)」を2026年12月8日に発売しました。全4色展開で、価格は63,360円 (税込)。 「ICON」...",
-   "date": "2026-12-28T02:15:43+00:00"
   },
   {
    "key": "shasha",
